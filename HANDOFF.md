@@ -51,7 +51,7 @@
 - Giro guidato: `TOUR` in `kit.js`, 6 passi alla prima apertura e 3 alla prima scheda di un'ottica. Si salta, e si rivede dalla Guida.
 - Doppioni: marca + modello + seriale devono essere unici (`idn`). Duplica copia i dati tecnici, la foto e i tag, non test, foto di prova e condizioni.
 - `breathloop.js`: filmato in loop nella pagina e GIF scritta senza librerie. I fotogrammi intermedi sono ricostruiti con l'ingrandimento misurato.
-- Carattere: Unbounded Medium, incluso nel file (`src/unbounded.woff`, ridotto da quello di Google Fonts). L'app va su internet per verificare gli aggiornamenti, inviare messaggi e, sul sito, leggere `furti.json`. Tenere `src/licenze/Unbounded-OFL.txt` nel repository.
+- Carattere: Unbounded Medium, incluso nel file (`src/unbounded.woff`, ridotto da quello di Google Fonts). L'app va su internet per verificare gli aggiornamenti, inviare messaggi e, sul sito, leggere `furti.json` e contare le visite. Tenere `src/licenze/Unbounded-OFL.txt` nel repository.
 
 ## Archivio sul computer, condivisione, aggiornamenti (versione 2.2.0)
 - `disk.js`: casella "Archivia sul computer" (solo Chrome ed Edge, API `showDirectoryPicker`). Il browser resta la copia di lavoro, la cartella è lo specchio: `Ottiche/<ottica>/{scheda.json, foto.jpg, report.html, risultati.csv, originali/}`, `Set/`, `Report/`, `Carte da stampare/`, `Condivisi/`, `Lens Lab.html`, `Icona Lens Lab.png`. Al collegamento vince la scheda con `mt` più recente; le foto si sommano, tranne quelle eliminate (`L.rmv`, `S.set.gone`).
@@ -59,6 +59,7 @@
 - Velo sui neri: `edSave` salva le zone e misura subito la foto tracciata (`L.roi.ref`), poi rimisura le altre. `retrace` riapre l'ultima foto dall'archivio. Una sola zona per tipo.
 - `gallery.js`: foto dell'ottica (record `gal`, massimo 12, mai nello zaino) e stato a più voci (`L.cos`, chiavi separate da spazio; le voci in contraddizione si escludono). Se si condivide senza seriali e condizioni, foto e stato restano fuori.
 - `update.js`: versione, aggiornamenti, responsabilità.
+- `count.js`: visite e funzioni usate, su lenslab.goatcounter.com. Solo dal sito pubblicato, mai dalle copie o dagli zip condivisi. `#non-contare` nell'indirizzo esclude quel browser, `#conta` lo riattiva.
 - `theft.js`: messaggi e ottiche rubate. I messaggi partono dal browser con Web3Forms; la chiave sta in `modulo.json`, accanto a `index.html`, e l'indirizzo email non compare nel codice. `furti.json` è l'elenco pubblico: ogni segnalazione arriva per email con la riga già pronta da incollare tra le parentesi quadre, con una virgola tra una riga e l'altra. L'app scarica l'elenco e confronta marca e seriale sul computer di chi la usa.
 - **Negli aggiornamenti non ricaricare `modulo.json` e `furti.json`**: si perderebbero chiave ed elenco.
 - **Pubblicare una versione:** alza `VERSIONE` in `build.py`, lancia `python3 build.py`, carica il file sul sito come `index.html`. Il pulsante legge quella pagina e confronta il numero. Le copie create dal sito ne ricordano l'indirizzo; per un file distribuito in altro modo scrivi l'indirizzo in `SITO`.
