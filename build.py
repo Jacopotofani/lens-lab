@@ -1,5 +1,5 @@
 import pathlib
-VERSIONE='2.3.0'   # da alzare a ogni pubblicazione: il pulsante Verifica aggiornamenti legge questa
+VERSIONE='2.4.0'   # da alzare a ogni pubblicazione: il pulsante Verifica aggiornamenti legge questa
 CONTATORE='lenslab'   # codice GoatCounter, vuoto = nessun conteggio
 SITO='https://jacopotofani.github.io/lens-lab/'   # indirizzo della pagina online, per le copie non scaricate dal sito
 s=pathlib.Path(__file__).parent/'src';r=lambda n:(s/n).read_text()

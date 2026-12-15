@@ -128,3 +128,5 @@ section>.f textarea{width:100%}
 @media(prefers-reduced-motion:reduce){.x{transition:none}.x:hover,.x:focus-visible{transform:none}}
 main:has(.edw)>.x{display:none}
 .fur{margin-right:60px}.fur p{margin:6px 0 10px}#fursn{max-width:260px}
+.fl{display:grid;grid-template-columns:auto 1fr;gap:3px 16px;margin:10px 0;color:var(--fg)}.fl dt{color:var(--mu)}.fl dd{margin:0;font-weight:600}
+.ct{font-size:14px;color:var(--mu);margin:0 0 3px}.cos{margin:0 0 12px}

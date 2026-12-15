@@ -750,7 +750,6 @@ Messaggio non inviato: serve internet. Riprova.|Message not sent: an internet co
 L’invio dei messaggi non è ancora attivo. Riprova più avanti.|Sending messages is not active yet. Try again later.
 Troppi messaggi in poco tempo. Riprova più tardi.|Too many messages in a short time. Try again later.
 Messaggio non inviato: il servizio non lo ha accettato. Riprova più tardi.|Message not sent: the service did not accept it. Try again later.
-Ottica segnalata|Reported lens
 Questa ottica risulta segnalata come rubata.|This lens has been reported as stolen.
 Può esserci un errore, o puoi averla comprata in buona fede. Se l’hai segnalata tu, non devi fare niente.|There may be a mistake, or you may have bought it in good faith. If you reported it yourself, you do not need to do anything.
 Scrivici|Write to us
@@ -769,7 +768,6 @@ Accetto che marca, modello, seriale, data e città vengano pubblicati.|I agree t
 Invia segnalazione|Send report
 I dati passano dal servizio Web3Forms, che ce li consegna per email. Se ritrovi l’ottica, scrivici e la togliamo.|The data goes through the Web3Forms service, which delivers it to us by email. If you find the lens, write to us and we will remove it.
 Scrivi il numero di serie completo.|Write the full serial number.
-Seriale segnalato come rubato: {}. Controlla che marca e modello coincidano.|Serial reported as stolen: {}. Check that brand and model match.
 Nessuna segnalazione in questo elenco. Non è una garanzia: può non essere stata segnalata qui.|No report in this list. This is not a guarantee: it may not have been reported here.
 Non riesco a leggere l’elenco: serve internet. Riprova.|Cannot read the list: an internet connection is needed. Try again.
 Servono marca, modello e numero di serie.|Brand, model and serial number are needed.
@@ -782,3 +780,14 @@ Segnala furto|Report theft
 L’elenco delle ottiche rubate si basa su segnalazioni di chi usa Lens Lab. “Segnalata” non vuol dire che il furto è accertato, e non sostituisce una verifica con la polizia.|The list of stolen lenses is based on reports by Lens Lab users. “Reported” does not mean the theft is proven, and it does not replace a check with the police.
 Se invii un messaggio o una segnalazione, quello che scrivi passa da Web3Forms e arriva a noi per email. Lo usiamo solo per risponderti e per gestire la segnalazione. Per farlo cancellare, scrivici dalle Segnalazioni.|If you send a message or a report, what you write goes through Web3Forms and reaches us by email. We use it only to reply and to handle the report. To have it deleted, write to us from Feedback.
 Sul sito contiamo le visite e quali funzioni si usano, con GoatCounter e senza cookie. Non contiamo e non vediamo ottiche, seriali, foto o risultati.|On the site we count visits and which features are used, with GoatCounter and no cookies. We do not count or see lenses, serials, photos or results.
+Ottica rubata|Stolen lens
+Località del furto|Place of the theft
+Note aggiuntive|Additional notes
+Completa i punti qui sotto: marca, modello e numero di serie servono per riconoscerla.|Fill in the points below: brand, model and serial number are needed to identify it.
+Te l’hanno rubata? Usa il modulo per segnalare un furto|Was it stolen from you? Use the form to report a theft
+Questo seriale è nell’elenco delle ottiche rubate.|This serial is on the list of stolen lenses.
+Confronta marca e modello con la tua: ottiche diverse possono avere lo stesso numero di serie.|Compare brand and model with yours: different lenses can share the same serial number.
+È la stessa ottica: scrivici|It is the same lens: write to us
+Se marca o modello sono diversi, quasi certamente è un’altra ottica.|If brand or model are different, it is almost certainly another lens.
+Ho trovato un’ottica segnalata, codice|I found a reported lens, code
+Completa almeno marca, modello e numero di serie.|Fill in at least brand, model and serial number.
