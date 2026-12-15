@@ -1,0 +1,783 @@
+, fisso e non automatico.|, fixed, not automatic.
+{} modelli, dal 2015. Dove manca il segno ✓ i dati non sono ancora stati confrontati con una fonte online.|{} models, from 2015. Where ✓ is missing, the data has not yet been checked against an online source.
+{} di {}|{} of {}
+{} foto e {} diaframmi: abbinati in ordine di scatto.|{} photos and {} apertures: matched in shooting order.
+I tempi di scatto lo confermano.|The shutter speeds confirm it.
+I tempi di scatto però non tornano per {}: controlla l’ordine.|But the shutter speeds do not add up for {}: check the order.
+{} foto e {} diaframmi: abbinati in base ai tempi di scatto, partendo da {}.|{} photos and {} apertures: matched by shutter speed, starting from {}.
+Controlla.|Please check.
+Hai {} foto ma {} diaframmi: correggi l’elenco, oppure scrivi il diaframma sotto ogni foto.|Photos: {}. Apertures: {}. Correct the list, or type the aperture under each photo.
+35% centro, 30% bordi, 35% angoli (metà dei quali decisa dall’angolo peggiore). Fino al 15% in meno per l’aberrazione, fino al 10% per l’astigmatismo. 100 equivale a due terzi della nitidezza del riferimento. La scala è provvisoria.|35% centre, 30% edges, 35% corners (half of that decided by the worst corner). Up to 15% off for aberration, up to 10% for astigmatism. 100 equals two thirds of the reference sharpness. The scale is provisional.
+50, oppure 24-70|50, or 24-70
+A che distanza ti metti|How far to stand
+A tutta apertura|Wide open
+{} a {}|{} at {}
+A4 fino a circa 12 megapixel, A3 fino a circa 24, 50×70 oltre. Sono stime: sopra può pesare la qualità della stampa, e l’app ti avvisa.|A4 up to about 12 megapixels, A3 up to about 24, 50×70 beyond that. These are estimates: above them print quality may matter, and the app warns you.
+Abbina i diaframmi in ordine di scatto|Match apertures in shooting order
+Aberr. (px)|Aberr. (px)
+Aberrazione px|Aberration px
+Aberrazione:|Aberration:
+Adattatore|Adapter
+Adattatore, marca|Adapter brand
+Adattatore, modello|Adapter model
+Aggiunge 12 colori per confrontare la resa cromatica tra ottiche. Le misure di nitidezza sono identiche.|Adds 12 colours to compare colour rendering between lenses. Sharpness measurements are identical.
+Aggiungi foto|Add photos
+Aggiungi foto del bokeh|Add bokeh photos
+Aggiungi la foto dell’ottica|Add a photo of the lens
+Metti l’ottica nello zaino, con foto, numero di serie e tag.|Put the lens in your bag, with photo, serial number and tags.
+Aggiungi un’ottica|Add a lens
+Alcune ottiche sono in T-stop e altre in f-stop: a pari numero il diaframma non è identico.|Some lenses use T-stops and others f-stops: the same number is not the same aperture.
+Le macchine sono diverse: i punteggi risentono anche del sensore.|The cameras are different: scores also depend on the sensor.
+I test usano tipi di file diversi.|The tests use different file types.
+I formati di carta sono diversi: cambia la distanza, e un po’ anche la resa.|The chart sizes are different: the distance changes, and performance slightly too.
+Altezza (pixel)|Height (pixels)
+Alto destra|Top right
+Alto sinistra|Top left
+Basso destra|Bottom right
+Basso sinistra|Bottom left
+Altra macchina: scrivo io i dati|Other camera: I will type the data
+Altre note|Other notes
+Analizza {} foto|Analyse {} photos
+Analizzate {} foto su {}.|Photos analysed: {} of {}.
+Analizzo {} di {}: {}|Analysing {} of {}: {}
+carta troppo piccola nella foto: avvicinati o usa un’immagine con più pixel|chart too small in the photo: move closer or use an image with more pixels
+codice della carta non leggibile: scegli a mano tipo e formato in “Carta usata”|chart code not readable: choose type and size by hand under “Chart used”
+errore imprevisto, forse l’immagine è troppo grande per questo browser|unexpected error, the image may be too large for this browser
+formato non leggibile dal browser: usa JPEG o PNG (i RAW vanno prima convertiti)|format not readable by the browser: use JPEG or PNG (convert RAW files first)
+foto originale non salvata, spazio esaurito. Scarica lo .zip da “Dati”|original photo not saved, out of space. Download the .zip from “Data”
+per la carta a monitor servono diagonale e risoluzione del monitor (nella pagina “Carte da stampare”)|the monitor chart needs the monitor diagonal and resolution (under “Charts to print”)
+pixel del monitor troppo grandi nella foto: allontanati o usa un monitor più definito|monitor pixels too large in the photo: move back or use a sharper monitor
+salvataggio non riuscito per {}, esporta da “Dati”|{} could not be saved, export from “Data”
+solo {} quadrati misurabili su 35: foto troppo scura, troppo chiara o molto sfocata|only {} of 35 squares can be measured: photo too dark, too bright or very blurred
+trovati i mirini ma non i quadrati: la carta è troppo inclinata, piegata o coperta|targets found but not the squares: the chart is too tilted, bent or covered
+carta non riconosciuta: trovati {} mirini su 4. Inquadra tutta la carta, senza riflessi, e controlla che sia una carta Lens Lab 2|chart not recognised: {} of 4 targets found. Frame the whole chart, without reflections, and check that it is a Lens Lab 2 chart
+Ancora nessuna foto.|No photos yet.
+Angoli|Corners
+Angoli (stop)|Corners (stops)
+Angoli (stop):|Corners (stops):
+Angoli stop|Corners stops
+Angoli:|Corners:
+Angoli non misurabili: troppo sfocati, coperti o fuori dal fotogramma.|Corners cannot be measured: too blurred, covered or out of frame.
+Angolo alto destra|Top right corner
+Angolo alto sinistra|Top left corner
+Angolo basso destra|Bottom right corner
+Angolo basso sinistra|Bottom left corner
+Angolo alto dx|Corner top right
+Angolo alto sx|Corner top left
+Angolo basso dx|Corner bottom right
+Angolo basso sx|Corner bottom left
+Stella, a metà campo|Star, mid-field
+{}: foto a sinistra, riferimento a destra|{}: photo on the left, reference on the right
+Anno|Year
+Annulla|Cancel
+Anteprima carta {}|Preview, chart: {}
+Apertura|Aperture
+Apertura massima|Maximum aperture
+Apri|Open
+Apri {}|Open {}
+Apri affiancate|Open side by side
+Aprile affiancate|Open side by side
+Apri la foto a tutto schermo|Open the photo full screen
+Apri le foto affiancate|Open the photos side by side
+Apro la foto…|Opening the photo…
+Copia ridotta: l’originale non è in archivio.|Reduced copy: the original is not in the library.
+Nessuna foto a {} per questa ottica.|No photo at {} for this lens.
+Nello zaino|My bag
+Principale|Main
+Archivio del browser non disponibile: i dati restano finché la pagina è aperta. Esporta da “Dati”.|Browser storage is not available: data stays only while the page is open. Export from “Data”.
+Archivio del browser: {} MB usati, circa {} GB a disposizione.|Browser storage: {} MB used, about {} GB available.
+Il browser può cancellarlo se il disco è pieno: scarica una copia.|The browser may delete it if the disk is full: download a copy.
+Il browser si è impegnato a non cancellarlo da solo.|The browser has agreed not to delete it on its own.
+Lens Lab è aperta in un’altra scheda con una versione precedente. Chiudila per continuare.|Lens Lab is open in another tab with an older version. Close it to continue.
+Area bruciata|Clipped area
+Astigm.|Astigm.
+Astigmatismo|Astigmatism
+Astigmatismo:|Astigmatism:
+Automatica: la leggo dai metadati della foto|Automatic: read from the photo metadata
+Automatica: leggo il codice|Automatic: read the code
+Avevi scelto {}, ma il codice sulla carta dice {}: ho usato il codice.|You chose {}, but the code on the chart says {}: the code was used.
+Avvisi|Warnings
+Bianco e nero|Black and white
+Colori|Colour
+Bianco e nero {}|Black and white {}
+Colori {}|Colour {}
+{} | {}|{} | {}
+Bilanciamento del bianco automatico in almeno una foto: impostalo fisso.|Automatic white balance in at least one photo: set it to a fixed value.
+Bilanciamento del bianco corretto per la luce che usi|White balance set for the light you use
+Bilanciamento del bianco da correggere: il foglio risulta {}. Impostalo in base alla luce usata.|White balance needs correcting: the paper looks {}. Set it for the light you use.
+giallo|yellow
+blu|blue
+verde|green
+Bordi|Edges
+Breathing non misurato: {}.|Breathing not measured: {}.
+errore imprevisto|unexpected error
+la differenza tra le due foto è troppo grande: controlla che la macchina non si sia spostata|the difference between the two photos is too large: check that the camera did not move
+le due foto hanno proporzioni diverse: usa due scatti della stessa fotocamera, non ritagliati|the two photos have different proportions: use two uncropped shots from the same camera
+non riesco a sovrapporre le due foto: macchina ferma, stessa scena con dettagli ben visibili, diaframma chiuso (f/11 o f/16)|the two photos cannot be matched: keep the camera still, use the same scene with visible detail, stop down (f/11 or f/16)
+Calcolo per un sensore full frame: scegli la macchina per quello giusto.|Calculated for a full frame sensor: choose your camera for the right one.
+Cambio di inquadratura|Framing change
+Carica le foto: l’app controlla l’esposizione, misura e ti dice il diaframma migliore.|Load the photos: the app checks exposure, measures and tells you the best aperture.
+Carta|Chart
+Carta non parallela al sensore ({}%): può falsare il confronto tra gli angoli.|Chart not parallel to the sensor ({}%): this can distort the comparison between corners.
+Carta usata|Chart used
+Carta: {}|Chart: {}
+foto {} pixel|photo {} pixels
+{} pixel per mm ({} ppi reali sulla carta)|{} pixels per mm ({} real ppi on the chart)
+angoli misurati al {}% della distanza dal centro|corners measured at {}% of the distance from the centre
+Carte da stampare|Charts to print
+Centro|Centre
+Centro, bordi e angoli in {}. Punteggi confrontabili a parità di macchina e impostazioni.|Centre, edges and corners in {}. Scores are comparable with the same camera and settings.
+Centro, bordi, angoli (MTF50):|Centre, edges, corners (MTF50):
+Cerca nello zaino|Search my bag
+Cerca per nome, seriale o tag|Search by name, serial or tag
+Chiudi|Close
+Classifica|Ranking
+Come funziona|How it works
+Come scattare|How to shoot
+Comincia aggiungendo la tua prima ottica|Start by adding your first lens
+Con avvisi|With warnings
+Con i grandangoli l’A4 obbliga a stare molto vicino, dove molte ottiche rendono meno: meglio il 50×70.|With wide angles, A4 forces you very close, where many lenses perform worse: 50×70 is better.
+Con un’ottica manuale|With a manual lens
+Condizioni|Condition
+Conferma|Confirm
+Confronta|Compare
+Confronta {} ottiche|Compare {} lenses
+Confronta queste {}|Compare these {}
+Contrasto|Contrast
+Contrasto basso: riflessi sulla carta, stampa sbiadita, profilo log o velo.|Low contrast: reflections on the chart, faded print, log profile or veiling glare.
+Controluce|Backlight
+Corretta|Correct
+Corretta ({})|Correct ({})
+Quasi bruciata|Almost clipped
+Quasi bruciata ({})|Almost clipped ({})
+Sovraesposta|Overexposed
+Sovraesposta ({})|Overexposed ({})
+Sottoesposta|Underexposed
+Sottoesposta ({})|Underexposed ({})
+Un po’ scura|A little dark
+Un po’ scura ({})|A little dark ({})
+Correzioni obiettivo spente (distorsione, vignettatura, aberrazione).|Lens corrections off (distortion, vignetting, aberration).
+Cosa vogliono dire i numeri|What the numbers mean
+Da provare|Not tested
+da provare|not tested
+Data|Date
+Data scatto|Capture date
+Dati|Data
+Dati di scatto|Shooting data
+Dati inventati|Made-up data
+Delta E colori|Colour delta E
+Deseleziona|Deselect
+Dettagli|Details
+Dettagli a {}|Details at {}
+Diaframma|Aperture
+Diaframma chiuso, f/11 o f/16, così la scena resta leggibile anche fuori fuoco.|Stop down to f/11 or f/16, so the scene stays readable even out of focus.
+Diaframma di {}|Aperture of {}
+Diaframma migliore|Best aperture
+Diaframma migliore: {}, con {} punti su 100.|Best aperture: {}, with {} points out of 100.
+Praticamente alla pari: {}.|Practically level: {}.
+Nessuna foto valida.|No valid photos.
+Un solo diaframma valido ({}, {} punti): aggiungine altri per trovare il migliore.|Only one valid aperture ({}, {} points): add more to find the best one.
+Diaframmi fotografati|Apertures photographed
+Diaframmi in|Apertures in
+Diagonale (pollici)|Diagonal (inches)
+Difetti|Defects
+Differenza di colore tra le due: ΔE {} (sotto 2 è difficile vederla). Vale se luce, bianco e foglio sono gli stessi.|Colour difference between the two: ΔE {} (below 2 it is hard to see). Valid if light, white balance and sheet are the same.
+Dimostrazione con ottiche e risultati inventati. Niente viene salvato.|Demo with made-up lenses and results. Nothing is saved.
+Distanza dal sensore, circa|Distance from the sensor, approx.
+Distanza minima di fuoco|Minimum focus distance
+Distors.|Distort.
+Distorsione|Distortion
+Distorsione:|Distortion:
+Dure|Stiff
+Un po’ dure|Slightly stiff
+Fluide|Smooth
+Lasche|Loose
+Elenco|List
+Elimina|Delete
+Elimina definitivamente|Delete permanently
+Elimina ottica|Delete lens
+Eliminazione non riuscita.|Could not delete.
+Elimini l’ottica con tutti i suoi risultati. Non si può annullare.|You are deleting the lens with all its results. This cannot be undone.
+Esci|Exit
+Esposizione|Exposure
+File .zip non creato: {}.|.zip file not created: {}.
+più di 4 GB|more than 4 GB
+File lineare (RAW senza curva)|Linear file (RAW without a curve)
+File non aperto: {}.|File not opened: {}.
+File non leggibile.|File not readable.
+Filtra per tag|Filter by tag
+Focale|Focal length
+Focale (mm)|Focal length (mm)
+Focale mm|Focal length mm
+Focale scheda mm|Lens focal length mm
+Formato|Format
+Formato sensore|Sensor format
+Medio formato|Medium format
+Foto|Photos
+Foto {}|Photo {}
+Foto affiancate|Photos side by side
+Foto della carta|Chart photos
+Foto d’esempio|Sample photos
+Fotografa la carta a ogni diaframma, con lo stesso inquadramento.|Photograph the chart at every aperture, with the same framing.
+Fuoco minimo|Min. focus
+Galleria|Gallery
+Ghiere|Rings
+Guida|Guide
+Hai scelto {}, ma i metadati dicono {}.|You chose {}, but the metadata says {}.
+Hai scritto {}, i metadati dicono {}.|You typed {}, the metadata says {}.
+I RAW vanno convertiti in JPEG o PNG. Dai video esporta un fotogramma alla risoluzione piena.|RAW files must be converted to JPEG or PNG. From video, export a frame at full resolution.
+I colori sono relativi: verde il quadrato più nitido di questa foto, rosso i peggiori.|Colours are relative: green is the sharpest square in this photo, red the worst.
+Quattro angoli: alto sinistra {}, alto destra {}, basso sinistra {}, basso destra {}.|Four corners: top left {}, top right {}, bottom left {}, bottom right {}.
+Contrasto {}%.|Contrast {}%.
+Riferimento perfetto: {}.|Perfect reference: {}.
+I grigi non corrispondono a un profilo standard: controlla che non ci siano LUT, preset, profili log o curve. Se il profilo è già standard, può essere la stampa.|The greys do not match a standard profile: check that there are no LUTs, presets, log profiles or curves. If the profile is already standard, it may be the print.
+I pixel del monitor limitano la misura: allontana la fotocamera, usa una focale più corta o un monitor più definito.|The monitor pixels limit the measurement: move the camera back, use a shorter focal length or a sharper monitor.
+I punteggi si confrontano a parità di macchina, tipo di file e impostazioni. Non coincidono con quelli di Imatest.|Compare scores only with the same camera, file type and settings. They do not match Imatest scores.
+I quadrati non sono dove dovrebbero: la carta non è piana.|The squares are not where they should be: the chart is not flat.
+ISO diversi nella serie ({}): meglio tenerli fissi.|Different ISO values in the series ({}): better to keep it fixed.
+Il confronto con il riferimento|Comparison with the reference
+Il disegno è lo stesso in tutti i formati. L’app riconosce da sola tipo e formato dal codice stampato in basso al centro.|The design is the same at every size. The app recognises type and size from the code printed at the bottom centre.
+Il file .zip contiene la scheda e tutte le foto originali: è la tua copia di sicurezza. La scheda .json è leggera ma non ha gli originali.|The .zip file contains the record and all the original photos: it is your backup. The .json record is light but has no originals.
+Il file .zip non è leggibile.|The .zip file is not readable.
+Il file non è una scheda Lens Lab.|The file is not a Lens Lab record.
+Il testo non è una scheda Lens Lab.|The text is not a Lens Lab record.
+Nel file .zip non c’è una scheda Lens Lab.|There is no Lens Lab record in the .zip file.
+Il massimo è {} foto: ne ho aggiunte {}.|The maximum is {} photos: {} added.
+Il seriale dell’ottica nei metadati ({}) è diverso da quello della scheda.|The lens serial in the metadata ({}) differs from the one in the record.
+Il tag della focale si aggiunge da solo.|The focal length tag is added automatically.
+Imperiale|Imperial
+Metrica|Metric
+Metrica e imperiale|Metric and imperial
+Importa|Import
+Importa dal testo|Import from text
+Importa una scheda|Import a record
+Importa una scheda che hai già|Import a record you already have
+Impostazioni del test|Test settings
+In copisteria|At the print shop
+Incolla il foglio su un supporto rigido e piano.|Glue the sheet to a rigid, flat board.
+Innesto|Mount
+Inquadra stretto:|Frame tightly:
+Inquadratura larga: gli angoli sono misurati al {}% della distanza dal centro, si può arrivare al {}%. Avvicinati finché i quadrati esterni quasi toccano il bordo della foto.|Loose framing: corners are measured at {}% of the distance from the centre, {}% is possible. Move closer until the outer squares almost touch the edge of the photo.
+Intera|Fit
+JPEG o PNG con profilo standard|JPEG or PNG with a standard profile
+JPEG o PNG, una per diaframma. Il diaframma si legge dai metadati.|JPEG or PNG, one per aperture. The aperture is read from the metadata.
+La bianco e nero va bene su una normale laser. Per la colori chiedi la stampa a colori.|Black and white is fine on a normal laser printer. For the colour chart, ask for colour printing.
+La carta occupa una parte troppo piccola del fotogramma: gli angoli dell’ottica non sono misurabili. Avvicinati finché la carta riempie l’altezza.|The chart fills too little of the frame: the lens corners cannot be measured. Move closer until the chart fills the frame.
+La foto ha {} pixel per mm di carta: a questo dettaglio può pesare la qualità della stampa.|The photo has {} pixels per mm of chart: at this level of detail print quality may matter.
+Per questa fotocamera è meglio un formato più grande.|A larger size is better for this camera.
+La foto è {}, il sensore {}: immagine ritagliata o ridimensionata. I valori in lp/mm presumono tutta la larghezza del sensore.|The photo is {}, the sensor {}: cropped or resized image. Values in lp/mm assume the full sensor width.
+La più economica. Misura nitidezza, aberrazione, distorsione, vignettatura. Le stelle servono per il confronto a occhio.|The cheapest. Measures sharpness, aberration, distortion, vignetting. The stars are for comparing by eye.
+La scala di grigi non è leggibile (stampa o esposizione): ho usato la curva JPEG standard.|The grey scale is not readable (print or exposure): the standard JPEG curve was used.
+La tua foto e il riferimento, agli stessi pixel|Your photo and the reference, at the same pixels
+Lamelle|Blades
+Larghezza (pixel)|Width (pixels)
+Larghezza sensore (mm)|Sensor width (mm)
+Limiti|Limits
+Livello bianco|White level
+Luce non uniforme: {} stop da un lato all’altro.|Uneven light: {} stops from one side to the other.
+L’app riconosce la carta e ne ridisegna la versione perfetta con gli stessi pixel della tua foto e la stessa inquadratura. Misura entrambe allo stesso modo: il riferimento è il massimo che quei pixel possono registrare.|The app recognises the chart and redraws a perfect version with the same pixels and framing as your photo. It measures both the same way: the reference is the most those pixels can record.
+L’esposizione cambia di {} stop tra le foto: usa la priorità di diaframmi.|Exposure changes by {} stops between photos: use aperture priority.
+Mettendo a fuoco vicino si allarga.|It widens when focusing close.
+Mettendo a fuoco vicino si stringe.|It tightens when focusing close.
+L’originale non è in archivio. Analizza di nuovo la foto per conservarlo.|The original is not in the library. Analyse the photo again to keep it.
+MTF50 angoli c/px|MTF50 corners c/px
+MTF50 angoli lp/mm|MTF50 corners lp/mm
+MTF50 bordi c/px|MTF50 edges c/px
+MTF50 bordi lp/mm|MTF50 edges lp/mm
+MTF50 centro c/px|MTF50 centre c/px
+MTF50 centro lp/mm|MTF50 centre lp/mm
+Macchina|Camera
+Macchina: {}|Camera: {}
+non indicata|not specified
+sensore {} mm|sensor {} mm
+{} pixel ({} MP)|{} pixels ({} MP)
+seriale corpo {}|body serial {}
+ottica nei metadati: {}|lens in metadata: {}
+dati non ancora confrontati con una fonte online|data not yet checked against an online source
+metadati assenti|no metadata
+macchina da scegliere sopra|choose the camera above
+{} (non in elenco)|{} (not in the list)
+Macchina usata|Camera used
+Macchine in elenco|Cameras in the list
+Mappa della nitidezza (MTF50 di ogni quadrato, cicli per pixel)|Sharpness map (MTF50 of each square, cycles per pixel)
+Mappa della nitidezza sulla carta|Sharpness map on the chart
+Marca|Brand
+Marca ottica|Lens brand
+Misura completata.|Measurement completed.
+Misuro…|Measuring…
+Modello|Model
+Modello ottica|Lens model
+Modifica|Edit
+Modifica ottica|Edit lens
+Mostra bianco e nero|Show black and white
+Mostra colori|Show colour
+Mostra il testo|Show the text
+Muovi insieme|Move together
+Nessuna ottica con questi filtri.|No lenses match these filters.
+Nessun ritaglio in comune a questo diaframma.|No crops in common at this aperture.
+Niente LUT, preset, log o simulazioni pellicola. Nitidezza al minimo.|No LUTs, presets, log or film simulations. Sharpening at minimum.
+Nitidezza artificiale rilevata (aloni sui bordi): azzerala nella fotocamera o nel convertitore, altrimenti l’MTF50 è gonfiato.|Artificial sharpening detected (halos at the edges): turn it off in the camera or converter, otherwise MTF50 is inflated.
+Nitidezza non misurabile al centro o ai bordi.|Sharpness cannot be measured at the centre or edges.
+Nitidezza per zona|Sharpness by area
+Nitidezza per zona (100 = limite pratico del sensore)|Sharpness by area (100 = practical sensor limit)
+Nome|Name
+Nome della macchina|Camera name
+Non riconosco la macchina dai metadati di almeno una foto: sceglila in “Macchina usata”.|The camera is not recognised from the metadata of at least one photo: choose it under “Camera used”.
+Non salvato nell’archivio del browser.|Not saved in browser storage.
+Non salvato nell’archivio del browser: spazio esaurito.|Not saved in browser storage: out of space.
+Il dato resta finché la pagina è aperta: esportalo subito da “Dati”.|The data stays while the page is open: export it now from “Data”.
+Non valida|Not valid
+Non valida.|Not valid.
+Valida|Valid
+Nota|Note
+Note|Notes
+Numero di lamelle|Number of blades
+Numero di serie|Serial number
+Nuova ottica|New lens
+Olio lamelle|Blade oil
+Olio sulle lamelle|Oil on the blades
+Tracce|Traces
+Sì|Yes
+Oppure usa un monitor|Or use a monitor
+Ordina|Sort
+Ordine di scatto|Shooting order
+Ottica|Lens
+PNG bianco e nero|PNG black and white
+PNG colori|PNG colour
+Pixel|Pixels
+Pixel altezza|Pixel height
+Pixel larghezza|Pixel width
+Più recenti|Most recent
+Preparo il file…|Preparing the file…
+Prima di scattare|Before shooting
+Priorità di diaframmi, ISO fissi e bassi: cambia il tempo, non la luminosità. Bianco chiaro ma non bruciato.|Aperture priority, low fixed ISO: the shutter speed changes, not the brightness. White should be bright but not clipped.
+Profilo diverso: uso la scala di grigi della carta|Other profile: use the grey scale on the chart
+Profilo standard.|Standard profile.
+Punteggio|Score
+Punteggio a ogni diaframma|Score at each aperture
+Punteggio per diaframma|Score by aperture
+Punti|Score
+Punti:|Score:
+{}: {} punti|{}: {} points
+Puoi anche incollare qui il testo di una scheda|You can also paste the text of a record here
+Quale formato:|Which size:
+Quasi sovraesposta (bianco a {} su 255): togli circa {} stop.|Almost overexposed (white at {} of 255): reduce by about {} stops.
+Un po’ scura (bianco a {} su 255): aggiungi circa {} stop.|A little dark (white at {} of 255): add about {} stops.
+Sottoesposta: il bianco della carta è solo a {} su 255. Aggiungi circa {} stop.|Underexposed: the chart white is only at {} of 255. Add about {} stops.
+Sovraesposta: il bianco della carta è bruciato ({}% dei punti). Riscatta con almeno 1 stop in meno.|Overexposed: the chart white is clipped ({}% of points). Reshoot with at least 1 stop less.
+Revisione|Service
+Ultima revisione|Last service
+marzo 2024|March 2024
+Riferimento|Reference
+Riferimento non creato: {}|Reference not created: {}
+immagine troppo grande per questo browser|image too large for this browser
+Risultati|Results
+Salva e vai al test|Save and go to the test
+Salva modifiche|Save changes
+Salva zone|Save areas
+Scala|Scale
+Scala delle distanze|Distance scale
+Scarica il riferimento completo (JPG {}, {} dpi)|Download the full reference (JPG {}, {} dpi)
+Scarica report|Download report
+Scarica tabella CSV|Download CSV table
+Scarica tutto (.zip)|Download everything (.zip)
+Scaricato.|Downloaded.
+Per {} foto l’originale non era in archivio.|Photos without an original in the library: {}.
+Scegli almeno due ottiche qui sopra, oppure selezionale nello zaino.|Choose at least two lenses above, or select them in your bag.
+Servono almeno due ottiche con un test valido, oppure con foto di flare o bokeh.|You need at least two lenses with a valid test, or with flare or bokeh photos.
+Per confrontare le misure servono almeno due ottiche con un test valido.|To compare measurements you need at least two lenses with a valid test.
+Vai allo zaino|Go to my bag
+Scegli la carta|Choose the chart
+Scegli la foto|Choose the photo
+Scheda completa|Full record
+Scheda importata: {} elementi su {}.|Record imported: {} of {} items.
+Foto originali: {}.|Original photos: {}.
+{} non salvate, spazio esaurito.|{} not saved, out of space.
+Scheda ottica|Lens record
+Scrivi i dati del monitor su cui mostri la carta: servono anche per l’analisi. Poi aprila a tutto schermo e fotografa quello.|Enter the data of the monitor showing the chart: the analysis needs it too. Then open the chart full screen and photograph it.
+Scrivi i diaframmi che hai fotografato.|Type the apertures you photographed.
+Scrivi il diaframma di ogni foto.|Type the aperture of every photo.
+Scrivi nome e larghezza del sensore della macchina.|Type the camera name and sensor width.
+Se fotografi un monitor, i suoi dati sono nella pagina “Carte da stampare”: {} pollici, {} pixel.|If you photograph a monitor, its data is on the “Charts to print” page: {} inches, {} pixels.
+Se fotografi un monitor, i suoi dati sono nella pagina “Carte da stampare”: diagonale non ancora indicata.|If you photograph a monitor, its data is on the “Charts to print” page: diagonal not entered yet.
+Se il bianco della carta è bruciato o troppo scuro, la foto è segnata “Non valida” e non riceve punti: una foto bruciata sembra più nitida di quanto sia.|If the chart white is clipped or too dark, the photo is marked “Not valid” and gets no score: a clipped photo looks sharper than it is.
+Seleziona {} per il confronto|Select {} for comparison
+Selezionane un’altra|Select another one
+Sensore|Sensor
+Sensore altezza mm|Sensor height mm
+Sensore larghezza mm|Sensor width mm
+Seriale|Serial
+Senza seriale|No serial
+Seriale corpo|Body serial
+Seriale ottica|Lens serial
+non indicato|not specified
+Servono almeno marca e modello.|Brand and model are required.
+Servono solo marca e modello. Il resto puoi aggiungerlo quando vuoi.|Only brand and model are required. You can add the rest whenever you like.
+Soggetto vicino e luci piccole lontane sullo sfondo. Per confrontare ottiche diverse usa le stesse distanze e gli stessi diaframmi.|Close subject and small distant lights in the background. To compare lenses, use the same distances and apertures.
+Solo scheda (.json)|Record only (.json)
+Sorgente forte dentro l’inquadratura o appena fuori. Per confrontare ottiche diverse usa la stessa luce, la stessa posizione e gli stessi diaframmi.|Strong light source in the frame or just outside it. To compare lenses, use the same light, position and apertures.
+Squilibrio angoli|Corner imbalance
+Squilibrio angoli:|Corner imbalance:
+Stampa al 100%, carta bianca opaca, qualità massima. Se il foglio viene adattato alla pagina la prova resta valida.|Print at 100%, matte white paper, best quality. If the sheet is scaled to fit the page, the test is still valid.
+Stampa una carta, o mostrala su un monitor.|Print a chart, or show it on a monitor.
+Stato|Status
+Su iPhone e iPad le foto molto grandi possono non aprirsi: usa un computer.|On iPhone and iPad very large photos may not open: use a computer.
+Tag|Tags
+Tag, separati da uno spazio|Tags, separated by a space
+Tempo|Shutter
+Tempo s|Shutter s
+Test con la carta|Chart test
+Testa una nuova lente|Test a new lens
+Testo della scheda|Record text
+Tipo di file|File type
+Tipo di innesto|Mount type
+Tipo di zona|Area type
+Togli|Remove
+Togli {}|Remove {}
+Togli foto {}|Remove photo {}
+Togli i filtri|Clear filters
+Togli l’ultima|Remove the last one
+Trascina per spostare, rotella per ingrandire|Drag to move, scroll to zoom
+Treppiede, carta parallela, croce centrale al centro del fotogramma. Metti a fuoco una volta e blocca il fuoco.|Tripod, chart parallel, centre cross in the middle of the frame. Focus once and lock the focus.
+Tutte le misure|All measurements
+Unità:|Units:
+Un’ottica selezionata non ha ancora né un test valido né foto di flare o bokeh.|One selected lens has neither a valid test nor flare or bokeh photos yet.
+{} ottiche selezionate non hanno ancora né un test valido né foto di flare o bokeh.|{} selected lenses have neither a valid test nor flare or bokeh photos yet.
+Vedi|View
+Viene ritagliata al centro, in verticale 4:5.|It is cropped at the centre, vertical 4:5.
+Vignettatura dell’ottica a {} rispetto a {}: {} stop negli angoli misurati (la luce sulla carta si annulla nel confronto).|Lens vignetting at {} compared with {}: {} stops in the measured corners (the light on the chart cancels out).
+Vista|View
+Serie|Series
+Zone salvate.|Areas saved.
+Zoom del browser al 100%, Night Shift e simili spenti, stanza buia, tempo di posa di almeno 1/30. L’app toglie dal risultato l’effetto dei pixel del monitor. La stampa resta più affidabile: con ottiche molto nitide i pixel del monitor possono limitare la misura, e in quel caso te lo dice.|Browser zoom at 100%, Night Shift and similar off, dark room, shutter speed of 1/30 or slower. The app removes the effect of the monitor pixels from the result. Print is still more reliable: with very sharp lenses the monitor pixels can limit the measurement, and the app tells you when they do.
+{}: non leggibile, usa JPEG o PNG.|{}: not readable, use JPEG or PNG.
+{}: originale non salvato, spazio esaurito.|{}: original not saved, out of space.
+aggiunto da solo dalla focale|added automatically from the focal length
+cicli per pixel|cycles per pixel
+linee per millimetro|lines per millimetre
+linee per millimetro (lp/mm)|lines per millimetre (lp/mm)
+comprende gli errori della stampa. Usalo per confrontare ottiche sullo stesso foglio, non come valore assoluto.|includes print errors. Use it to compare lenses on the same sheet, not as an absolute value.
+con una foto 3:2 inquadrata stretta la misura arriva a circa l’86% della distanza tra centro e angolo estremo. L’ultimo pezzetto non è misurato: un’ottica che crolla proprio lì può sembrare migliore di com’è. Guardalo nelle foto a tutto schermo.|with a tightly framed 3:2 photo, the measurement reaches about 86% of the distance from the centre to the extreme corner. The last bit is not measured: a lens that collapses right there can look better than it is. Check it in the full screen photos.
+dal più aperto al più chiuso|from widest to smallest
+dal più chiuso al più aperto|from smallest to widest
+differenza tra dettagli radiali e tangenziali.|difference between radial and tangential detail.
+differenza tra l’angolo migliore e il peggiore. Se è alto anche a diaframma chiuso, con la carta parallela, l’ottica può essere decentrata.|difference between the best and worst corner. If it is high even stopped down, with the chart parallel, the lens may be decentred.
+diversi|mixed
+i quadrati esterni devono quasi toccare il bordo della foto, tutti visibili. Il margine bianco del foglio può restare fuori. Così gli angoli si misurano il più lontano possibile dal centro.|the outer squares must almost touch the edge of the photo, all visible. The white margin of the sheet can stay out. This way corners are measured as far from the centre as possible.
+il dettaglio più fine che conserva metà del contrasto. Più alto è meglio.|the finest detail that keeps half of its contrast. Higher is better.
+negativa a barilotto, positiva a cuscinetto, all’angolo del fotogramma.|negative is barrel, positive is pincushion, at the corner of the frame.
+quanto sono più scuri del centro. Comprende anche la luce sulla carta.|how much darker they are than the centre. Also includes the light on the chart.
+scarto tra i colori all’angolo del fotogramma, in pixel.|shift between colours at the corner of the frame, in pixels.
+scatta in ordine, dal più aperto al più chiuso: l’app abbina le foto ai diaframmi da sola, senza rinominare i file.|shoot in order, from widest to smallest: the app matches photos to apertures by itself, with no need to rename files.
+ΔE colori|Colour ΔE
+ΔE colori:|Colour ΔE:
+Senza diaframma|No aperture
+{} foto e 1 diaframma: abbinati in ordine di scatto.|{} photo and 1 aperture: matched in shooting order.
+Hai {} foto ma 1 diaframma: correggi l’elenco, oppure scrivi il diaframma sotto ogni foto.|Photos: {}. Apertures: 1. Correct the list, or type the aperture under each photo.
+Nero|Black
+Bianco|White
+Controluce e flare|Backlight and flare
+Aggiungi foto in controluce|Add backlit photos
+Quanto si velano i neri (misura facoltativa)|How much blacks wash out (optional measurement)
+Con una luce forte verso l’obiettivo, parte della luce si sparge dentro l’ottica e i neri diventano grigi. Questa prova misura quanto.|With a strong light towards the lens, some of it scatters inside the glass and blacks turn grey. This test measures how much.
+Prepara una scena con un oggetto nero opaco, un foglio bianco e una lampada accesa rivolta verso l’obiettivo.|Set up a scene with a matte black object, a white sheet and a lit lamp facing the lens.
+Scatta una foto a ogni diaframma, senza spostare niente.|Take one photo at each aperture, without moving anything.
+Su una delle foto traccia un rettangolo sul nero e uno sul bianco. Lo fai una volta sola, vale per tutte.|On one of the photos draw a rectangle on the black and one on the white. You do it once, it applies to all.
+L’app confronta le due zone in ogni foto: se il nero resta nero, il punteggio è alto. Il foglio bianco non deve essere bruciato.|The app compares the two areas in each photo: if black stays black, the score is high. The white sheet must not be clipped.
+Ritraccia nero e bianco|Redraw black and white
+Scegli la foto su cui tracciare|Choose the photo to draw on
+Aggiungi foto da misurare|Add photos to measure
+Nero e bianco tracciati.|Black and white drawn.
+Manca una zona: hai tracciato solo il nero.|One area is missing: you only drew the black.
+Manca una zona: hai tracciato solo il bianco.|One area is missing: you only drew the white.
+Nero rispetto al bianco|Black relative to white
+100 = il nero resta nero, 0 = il nero sale al 20% del bianco o più. Confronta solo foto fatte con la stessa scena.|100 = black stays black, 0 = black rises to 20% of white or more. Only compare photos of the same scene.
+Traccia un rettangolo sul nero e uno sul bianco|Draw a rectangle on the black and one on the white
+Scegli Nero o Bianco, poi trascina sulla foto.|Choose Black or White, then drag on the photo.
+Servono una zona Nero e una zona Bianco.|A Black area and a White area are needed.
+La zona Bianco è bruciata: riduci l’esposizione.|The White area is clipped: reduce exposure.
+La zona Bianco è troppo scura: aumenta l’esposizione.|The White area is too dark: increase exposure.
+La zona Nero è più luminosa della zona Bianco: ritraccia le zone.|The Black area is brighter than the White area: redraw the areas.
+a f/{}|at f/{}
+a T{}|at T{}
+{} macchine|{} cameras
+Macchina e carta|Camera and chart
+Hai provato questa ottica con più macchine o carte. Quella scelta qui è quella che vedi nello zaino.|You tested this lens with more than one camera or chart. The one chosen here is the one shown in your bag.
+Macchina per {}|Camera for {}
+una delle foto originali non è in archivio|one of the original photos is not in the library
+Quanto si muove l’inquadratura quando metti a fuoco|How much the framing moves when you focus
+Invisibile|Invisible
+Poco evidente|Barely noticeable
+Visibile|Visible
+Evidente|Noticeable
+Molto evidente|Very noticeable
+invisibile|invisible
+poco evidente|barely noticeable
+visibile|visible
+evidente|noticeable
+molto evidente|very noticeable
+{}: {}%|{}: {}%
+{}%, {}|{}%, {}
+{}%, {} (l’inquadratura cambia del {}%)|{}%, {} (framing changes by {}%)
+0% invisibile|0% invisible
+100% molto evidente|100% very noticeable
+Dal fuoco minimo all’infinito l’inquadratura cambia del {}%.|From minimum focus to infinity the framing changes by {}%.
+La percentuale dice quanto si nota, e arriva a 100 con un cambio del 10% o più. È una scala provvisoria e non entra nel punteggio di nitidezza.|The percentage says how noticeable it is, reaching 100 at a change of 10% or more. It is a provisional scale and does not affect the sharpness score.
+Macchina ferma su treppiede, davanti a una scena con dettagli fino ai bordi. Va bene anche la carta.|Camera still on a tripod, in front of a scene with detail up to the edges. The chart works too.
+Scatta 3 o più foto girando solo la ghiera: dalla distanza minima, a metà corsa, fino all’infinito. Ne bastano 2, il massimo è {}. Sugli zoom, stessa focale.|Take 3 or more photos turning only the ring: from minimum distance, through mid travel, to infinity. 2 are enough, the maximum is {}. On zooms, same focal length.
+Infinito|Infinity
+Intermedia|In between
+Scegli le foto|Choose the photos
+Apri minimo e infinito affiancate|Open minimum and infinity side by side
+Quanto si nota|How noticeable
+Breathing visibilità %|Breathing visibility %
+Breathing cambio inquadratura %|Breathing framing change %
+foto {}|photo {}
+Duplica|Duplicate
+Duplica ottica|Duplicate lens
+Stessi dati, altro esemplare. Scrivi il suo numero di serie: serve per distinguerlo. Test, foto e condizioni restano all’originale.|Same data, another copy. Type its serial number: it is needed to tell them apart. Tests, photos and condition stay with the original.
+Scrivi il numero di serie di questo esemplare: serve per distinguerlo dall’altro.|Type the serial number of this copy: it is needed to tell it apart from the other.
+Questa ottica, con questo seriale, è già nello zaino.|This lens, with this serial, is already in your bag.
+Per importare questa scheda elimina prima quella che hai.|To import this record, first delete the one you have.
+Hai già questa ottica nello zaino. Se è un altro esemplare, scrivi il suo numero di serie.|You already have this lens in your bag. If it is another copy, type its serial number.
+Chiudi la scheda e torna allo zaino|Close the record and go back to your bag
+Filmato del breathing|Breathing clip
+Posizione del fuoco|Focus position
+Pausa|Pause
+Riproduci|Play
+Scarica GIF|Download GIF
+GIF non creata.|GIF not created.
+I passaggi tra una foto e l’altra sono ricostruiti dalla misura.|The steps between one photo and the next are reconstructed from the measurement.
+Prepara il set|Build a set
+Scegli un gruppo di ottiche e guarda bokeh, controluce, nitidezza e colore sullo stesso foglio: capisci subito se stanno bene insieme.|Choose a group of lenses and see bokeh, backlight, sharpness and colour on one sheet: you can tell at once whether they work together.
+Nuovo set|New set
+I tuoi set|Your sets
+Chiudi il set|Close the set
+Nome del set|Set name
+Che cosa mostrare|What to show
+Nitidezza|Sharpness
+Colore|Colour
+Sfondo del foglio|Sheet background
+Foglio scuro|Dark sheet
+Foglio chiaro|Light sheet
+Esporta PDF|Export PDF
+Esporta immagine|Export image
+File non creato: {}.|File not created: {}.
+Serve un test con la carta a colori|Needs a test with the colour chart
+Nessun test a questo diaframma|No test at this aperture
+Nessuna foto: aggiungila|No photo: add one
+Nessuna foto a questo diaframma|No photo at this aperture
+Nessuna foto|No photo
+{}, {} punti|{}, {} points
+Scegli almeno una cosa da mostrare.|Choose at least one thing to show.
+Note del set|Set notes
+Il confronto vale se le foto sono della stessa scena, con la stessa luce e lo stesso bianco.|The comparison is valid if the photos show the same scene, with the same light and white balance.
+Conferma: elimina il set|Confirm: delete the set
+Elimina il set|Delete the set
+Aggiungi le ottiche che vuoi portare.|Add the lenses you want to bring.
+Campioni di colore|Colour samples
+Apertura che tutte raggiungono: {}.|Aperture they all reach: {}.
+Nitidezza simile in tutto il set, da {} a {} punti.|Similar sharpness across the set, from {} to {} points.
+Nitidezza diversa: {} ha {} punti, {} ne ha {}.|Different sharpness: {} has {} points, {} has {}.
+Colore coerente: nessuna ottica si allontana dal gruppo (ΔE massimo {}).|Consistent colour: no lens strays from the group (maximum ΔE {}).
+Colore: {} è la più lontana dal gruppo (ΔE {}).|Colour: {} is the furthest from the group (ΔE {}).
+Breathing più evidente: {}, {}%.|Most noticeable breathing: {}, {}%.
+Le ottiche sono state provate con macchine diverse: nitidezza e colore risentono anche del sensore.|The lenses were tested with different cameras: sharpness and colour also depend on the sensor.
+Rivedi il giro guidato|See the guided tour again
+Salta|Skip
+Indietro|Back
+Avanti|Next
+Fine|Done
+Il tuo zaino|Your bag
+Qui trovi tutte le tue ottiche, con punteggio e diaframma migliore. Puoi filtrarle per tag e cercarle.|All your lenses are here, with score and best aperture. You can filter them by tag and search them.
+Comincia da qui: foto, seriale, innesto, condizioni. Servono solo marca e modello.|Start here: photo, serial, mount, condition. Only brand and model are required.
+Stampa la carta|Print the chart
+In A4, A3 o 50×70, oppure mostrala su un monitor. La fotografi a ogni diaframma e l’app misura.|In A4, A3 or 50×70, or show it on a monitor. You photograph it at each aperture and the app measures.
+Due o più ottiche: grafico, classifica e foto originali affiancate, con zoom.|Two or more lenses: chart, ranking and original photos side by side, with zoom.
+Scegli le ottiche da portare e guarda su un solo foglio se stanno bene insieme. Lo esporti in PDF.|Choose the lenses to bring and see on one sheet whether they work together. You can export it as PDF.
+Spiega cosa vogliono dire i numeri. Da qui puoi rivedere questo giro quando vuoi.|Explains what the numbers mean. You can see this tour again from here at any time.
+Le prove|The tests
+Test con la carta, controluce, bokeh e breathing. Puoi farne anche solo una.|Chart test, backlight, bokeh and breathing. You can do just one if you like.
+Carica le foto|Load the photos
+Tutte insieme, una per diaframma. Con le ottiche manuali le abbini in ordine di scatto.|All together, one per aperture. With manual lenses you match them in shooting order.
+Fai una copia|Make a backup
+Da Dati scarichi la scheda con le foto originali. Fallo ogni tanto: il browser può cancellarle.|From Data you download the record with the original photos. Do it now and then: the browser may delete them.
+Le foto non dicono il diaframma, o dicono sempre lo stesso. Accendi quelli che hai scattato: li abbino alle foto in ordine di scatto.|The photos do not say the aperture, or always say the same one. Switch on the ones you shot: they are matched to the photos in shooting order.
+Diaframmi della ghiera: accendi quelli che ci sono, oppure scrivili separati da un trattino|Apertures on the ring: switch on the ones it has, or type them separated by a dash
+Diaframmi|Apertures
+Unità della distanza|Distance unit
+metri|metres
+centimetri|centimetres
+piedi|feet
+Possesso|Ownership
+Di proprietà|Owned
+Noleggiata|Rented
+Organizza, confronta e valuta le tue lenti come un pro, nel modo più economico di sempre|Organise, compare and rate your lenses like a pro, in the cheapest way ever
+Stampi una carta per pochi centesimi e la fotografi a ogni diaframma. Lens Lab ti dice quanto è nitida ogni ottica, a quale diaframma rende di più e quali stanno bene insieme. Le foto restano sul tuo computer.|Print a chart for a few cents and photograph it at each aperture. Lens Lab tells you how sharp each lens is, at which aperture it performs best and which ones work well together. Your photos stay on your computer.
+Clicca ovunque per cominciare|Click anywhere to start
+Archivia sul computer|Store on this computer
+Ricollega la cartella|Reconnect the folder
+Salvo…|Saving…
+Salvato in {}|Saved in {}
+Cartella da ricollegare|Folder to reconnect
+Con Chrome o Edge puoi anche tenere l’archivio in una cartella del computer: Lens Lab la crea e la aggiorna da sola a ogni modifica.|With Chrome or Edge you can also keep your archive in a folder on this computer: Lens Lab creates it and updates it at every change.
+La cartella dell’archivio non c’è più o è stata spostata: ricollegala.|The archive folder is gone or has been moved: reconnect it.
+Il browser ha tolto il permesso sulla cartella: ricollegala.|The browser removed the folder permission: reconnect it.
+Non riesco a scrivere nella cartella: {}.|Cannot write to the folder: {}.
+Questo browser non può scrivere in una cartella. Apri Lens Lab con Chrome o Edge, oppure usa “Scarica tutto” da Dati.|This browser cannot write to a folder. Open Lens Lab with Chrome or Edge, or use “Download everything” from Data.
+Cartella non collegata: {}.|Folder not connected: {}.
+Preparo l’archivio…|Preparing the archive…
+Archivio collegato alla cartella {}.|Archive connected to the folder {}.
+Ottiche lette dalla cartella: {}.|Lenses read from the folder: {}.
+Schede non leggibili: {}.|Unreadable records: {}.
+Cartella scollegata. I file sul computer restano dove sono; da ora Lens Lab salva solo nel browser.|Folder disconnected. The files on your computer stay where they are; from now on Lens Lab saves only in the browser.
+Salvato nella cartella {}: {}|Saved in the folder {}: {}
+Non trovo la cartella “archivio”. Estrai tutto lo .zip e apri “Apri Lens Lab.html” dalla cartella estratta.|The “archivio” folder is missing. Extract the whole .zip and open “Apri Lens Lab.html” from the extracted folder.
+Condividi|Share
+Condividi il set|Share the set
+Condividi lo zaino|Share the bag
+1 ottica. Chi riceve lo .zip lo estrae e apre “Apri Lens Lab.html” su un computer: vede tutto, confronta e compone un set, che può rimandarti.|1 lens. Whoever receives the .zip extracts it and opens “Apri Lens Lab.html” on a computer: they see everything, compare and build a set they can send back to you.
+{} ottiche. Chi riceve lo .zip lo estrae e apre “Apri Lens Lab.html” su un computer: vede tutto, confronta e compone un set, che può rimandarti.|{} lenses. Whoever receives the .zip extracts it and opens “Apri Lens Lab.html” on a computer: they see everything, compare and build a set they can send back to you.
+Foto originali, per lo zoom (circa {} MB)|Original photos, for zooming (about {} MB)
+Seriali, condizioni, foto dell’ottica, note e metadati completi|Serials, condition, lens photos, notes and full metadata
+Crea lo .zip|Create the .zip
+Rimanda la scelta|Send back your choice
+Il file non è un set Lens Lab.|The file is not a Lens Lab set.
+Set importato.|Set imported.
+Set importato. Ottiche che non hai nello zaino: {}.|Set imported. Lenses not in your bag: {}.
+Nella finestra che si apre crea una nuova cartella sulla scrivania, chiamala “Lens Lab” e selezionala. La scrivania intera di solito il browser non la accetta.|In the window that opens, create a new folder on your desktop, name it “Lens Lab” and select it. Browsers usually refuse the desktop itself.
+Se hai già un archivio Lens Lab, scegli quella cartella: le ottiche tornano qui. Al resto pensa Lens Lab: una cartella per ogni ottica con foto originali, report e scheda, più Set, Report e Carte da stampare.|If you already have a Lens Lab archive, choose that folder: your lenses come back here. Lens Lab does the rest: one folder per lens with original photos, report and record, plus Set, Report and Carte da stampare (charts).
+Scegli la cartella|Choose the folder
+File .zip creato, ma per {} foto l’originale non era disponibile: c’è solo l’anteprima.|.zip created, but for {} photos the original was not available: only the preview is included.
+Ricollega la cartella e riprova.|Reconnect the folder and try again.
+Controllo…|Checking…
+Hai già un archivio in una cartella? Spunta la casella e selezionala.|Already have an archive in a folder? Tick the box and select it.
+Aggiornamenti|Updates
+Versione {}|Version {}
+Verifica aggiornamenti|Check for updates
+Ricarica la pagina|Reload the page
+Scarica la nuova versione|Download the new version
+È uscita la versione {}. L’archivio non viene toccato.|Version {} is out. Your archive is not touched.
+Hai già l’ultima versione.|You already have the latest version.
+Non riesco a controllare: serve internet. Riprova più tardi.|Cannot check: an internet connection is needed. Try again later.
+Questa copia non sa da quale sito è stata scaricata. Apri Lens Lab dal sito per avere la versione più recente.|This copy does not know which site it came from. Open Lens Lab from the site to get the latest version.
+Scaricata. Metti il nuovo file al posto di quello vecchio: l’archivio resta.|Downloaded. Put the new file in place of the old one: your archive stays.
+Segnalazioni|Feedback
+Qualcosa non funziona o manca? Scrivilo qui.|Something not working or missing? Write it here.
+Tipo|Type
+Problema|Problem
+Suggerimento|Suggestion
+Domanda|Question
+Messaggio|Message
+Aggiungi versione dell’app e tipo di browser|Include app version and browser type
+Scrivi prima il messaggio.|Write the message first.
+Immagini, dati e responsabilità|Images, data and liability
+Le foto e i risultati restano tuoi. Lens Lab non li riceve e non ne conserva una copia: si trovano solo nel tuo browser o nella cartella del tuo computer, più le copie che scarichi o condividi tu.|Photos and results remain yours. Lens Lab does not receive them or keep a copy: they exist only in your browser or in the folder on your computer, plus any copies you download or share.
+Se cancelli i dati del browser o la cartella, non possiamo recuperarli. Tieni una copia di riserva.|If you clear your browser data or delete the folder, we cannot recover them. Keep a backup.
+Non siamo responsabili delle immagini caricate o condivise da chi usa Lens Lab, né della perdita dei dati. Usa solo foto che hai il diritto di usare.|We are not responsible for images loaded or shared by Lens Lab users, or for loss of data. Only use photos you have the right to use.
+I risultati sono indicativi e non sostituiscono la prova di un tecnico.|Results are indicative and do not replace a technician’s test.
+La cartella sul computer|The folder on your computer
+Mettere il logo sulla cartella e sul file (Mac)|Put the logo on the folder and the file (Mac)
+Apri “Icona Lens Lab.png” con Anteprima, poi premi ⌘A e ⌘C.|Open “Icona Lens Lab.png” in Preview, then press ⌘A and ⌘C.
+Nel Finder seleziona la cartella o il file e premi ⌘I.|In Finder, select the folder or the file and press ⌘I.
+Fai clic sull’icona piccola in alto a sinistra e premi ⌘V.|Click the small icon at the top left and press ⌘V.
+Questa è una copia sul computer: il suo archivio è separato da quello del sito.|This is a copy on your computer: its archive is separate from the one on the site.
+Apri il sito|Open the site
+Già presenti con lo stesso seriale, non importate: {}.|Already here with the same serial, not imported: {}.
+Con Chrome o Edge, spunta “Archivia sul computer”: nella cartella trovi le ottiche, i report, i set e il file “Lens Lab.html”, che apre il sito con un doppio clic. Se si apre un altro browser, fai clic destro sul file e scegli Apri con, Chrome. Il sito ha bisogno di internet.|With Chrome or Edge, tick “Store on this computer”: the folder holds your lenses, reports, sets and the file “Lens Lab.html”, which opens the site with a double click. If another browser opens, right-click the file and choose Open With, Chrome. The site needs an internet connection.
+Dove vuoi tenere l’archivio?|Where do you want to keep your archive?
+Sul computer (consigliato)|On your computer (recommended)
+Nel browser (rischioso)|In the browser (risky)
+Puoi continuare a usare la versione web, che salva foto e dati nel tuo browser. Se cancelli i dati del browser, perdi l’archivio. Puoi passare alla cartella quando vuoi.|You can keep using the web version, which saves photos and data in your browser. If you clear your browser data, you lose the archive. You can switch to the folder whenever you like.
+Continua nel browser|Continue in the browser
+Aspetto|Overall
+Corpo|Body
+Lenti|Glass
+Mint, come nuova|Mint, like new
+Ottima|Excellent
+Buona|Good
+Molto usata|Heavily used
+Graffi leggeri|Light scratches
+Graffi profondi|Heavy scratches
+Ammaccature|Dents
+Vernice consumata|Paint wear
+Filetto filtri rovinato|Damaged filter thread
+Ruggine o ossido|Rust or corrosion
+Lenti pulite|Clean glass
+Polvere interna|Internal dust
+Segni di pulizia|Cleaning marks
+Graffi leggeri sulle lenti|Light scratches on glass
+Graffi evidenti sulle lenti|Heavy scratches on glass
+Funghi|Fungus
+Haze, velo interno|Haze
+Scollamento|Separation
+Trattamento rovinato|Coating damage
+Spunta tutto quello che vale per questo esemplare.|Tick everything that applies to this copy.
+Foto dell’ottica|Lens photos
+Corpo, vetri, innesto, graffi: documenta com’è fatta e in che stato è. Si vedono solo qui, nella scheda.|Body, glass, mount, scratches: document what it looks like and its condition. They show only here, on the lens page.
+Apri la foto {} dell’ottica|Open lens photo {}
+Precedente|Previous
+Successiva|Next
+Scegli una foto e ritraccia|Choose a photo and redraw
+Carica un’altra foto|Load another photo
+Nero e bianco sono tracciati, ma non c’è ancora una foto misurata.|Black and white are drawn, but no photo has been measured yet.
+Su una delle foto traccia un rettangolo sul nero e uno sul bianco. Appena salvi vedi il risultato. Le zone valgono anche per le altre foto, se l’inquadratura è la stessa.|On one of the photos draw a rectangle on the black and one on the white. As soon as you save you see the result. The areas also apply to the other photos, if the framing is the same.
+{} punti su 100 a {}.|{} points out of 100 at {}.
+Nessuna foto valida: leggi il motivo qui sotto.|No valid photo: see why below.
+L’originale di questa foto non è in archivio: ricollega la cartella e riprova.|The original of this photo is not in the archive: reconnect the folder and try again.
+L’originale di questa foto non è in archivio. Carica un’altra foto.|The original of this photo is not in the archive. Load another photo.
+Foto originale non salvata, spazio esaurito.|Original photo not saved, storage is full.
+Manca il bianco: traccia un rettangolo sul foglio bianco.|White is missing: draw a rectangle on the white sheet.
+Manca il nero: traccia un rettangolo sull’oggetto nero.|Black is missing: draw a rectangle on the black object.
+Scrivi il diaframma di questa foto.|Write the aperture of this photo.
+Misura non riuscita: {}.|Measurement failed: {}.
+Foto misurata, ma non valida.|Photo measured, but not valid.
+Fatto: {} punti su 100 a {}.|Done: {} points out of 100 at {}.
+Il nero è al {} del bianco.|Black is at {} of white.
+Foto non rimisurate con le nuove zone: {}.|Photos not measured again with the new areas: {}.
+Chiudi la foto e torna indietro|Close the photo and go back
+Chiudi (Esc)|Close (Esc)
+Trascina sulla foto, prima sul nero e poi sul bianco. Per correggere una zona, scegli quale e ritracciala.|Drag on the photo, first on the black and then on the white. To correct an area, choose which one and draw it again.
+Diaframma di questa foto|Aperture of this photo
+Salva e misura|Save and measure
+La tua email, per risponderti|Your email, so we can reply
+Invia|Send
+Invio…|Sending…
+Il messaggio passa dal servizio Web3Forms, che lo consegna a noi per email. Le foto non vengono allegate.|The message goes through the Web3Forms service, which delivers it to us by email. Photos are not attached.
+Messaggio inviato. Grazie!|Message sent. Thank you!
+Questa è la demo: il messaggio non parte. Usa Lens Lab dal sito.|This is the demo: the message is not sent. Use Lens Lab from the site.
+Messaggio non inviato: serve internet. Riprova.|Message not sent: an internet connection is needed. Try again.
+L’invio dei messaggi non è ancora attivo. Riprova più avanti.|Sending messages is not active yet. Try again later.
+Troppi messaggi in poco tempo. Riprova più tardi.|Too many messages in a short time. Try again later.
+Messaggio non inviato: il servizio non lo ha accettato. Riprova più tardi.|Message not sent: the service did not accept it. Try again later.
+Ottica segnalata|Reported lens
+Questa ottica risulta segnalata come rubata.|This lens has been reported as stolen.
+Può esserci un errore, o puoi averla comprata in buona fede. Se l’hai segnalata tu, non devi fare niente.|There may be a mistake, or you may have bought it in good faith. If you reported it yourself, you do not need to do anything.
+Scrivici|Write to us
+Data del furto|Date of theft
+Città|City
+La tua email|Your email
+Ottiche rubate|Stolen lenses
+Stai comprando un’ottica usata? Controlla se il seriale è stato segnalato. Il confronto avviene qui: il seriale non viene inviato.|Buying a used lens? Check whether its serial has been reported. The check happens here: the serial is not sent.
+Numero di serie da controllare|Serial number to check
+Controlla|Check
+Segnala un furto|Report a theft
+Leggiamo ogni segnalazione prima di pubblicarla e ti chiediamo per email la denuncia e una foto del seriale, se ce l’hai. Nell’elenco pubblico compaiono solo marca, modello, seriale, data e città.|We read every report before publishing it and ask you by email for the police report and a photo of the serial, if you have one. The public list shows only brand, model, serial, date and city.
+Altro che può aiutare|Anything else that may help
+L’ottica è mia e ho fatto denuncia.|The lens is mine and I have filed a police report.
+Accetto che marca, modello, seriale, data e città vengano pubblicati.|I agree that brand, model, serial, date and city are published.
+Invia segnalazione|Send report
+I dati passano dal servizio Web3Forms, che ce li consegna per email. Se ritrovi l’ottica, scrivici e la togliamo.|The data goes through the Web3Forms service, which delivers it to us by email. If you find the lens, write to us and we will remove it.
+Scrivi il numero di serie completo.|Write the full serial number.
+Seriale segnalato come rubato: {}. Controlla che marca e modello coincidano.|Serial reported as stolen: {}. Check that brand and model match.
+Nessuna segnalazione in questo elenco. Non è una garanzia: può non essere stata segnalata qui.|No report in this list. This is not a guarantee: it may not have been reported here.
+Non riesco a leggere l’elenco: serve internet. Riprova.|Cannot read the list: an internet connection is needed. Try again.
+Servono marca, modello e numero di serie.|Brand, model and serial number are needed.
+Serve un indirizzo email valido: ti rispondiamo lì.|A valid email address is needed: we will reply there.
+Spunta le due conferme per inviare.|Tick both confirmations to send.
+Segnalazione inviata, codice {}. Ti scriviamo per email prima di pubblicarla.|Report sent, code {}. We will email you before publishing it.
+Furto|Theft
+Te l’hanno rubata? Segnalala: chi la carica in Lens Lab o ne controlla il seriale vedrà un avviso.|Was it stolen? Report it: anyone who loads it in Lens Lab or checks its serial will see a warning.
+Segnala furto|Report theft
+L’elenco delle ottiche rubate si basa su segnalazioni di chi usa Lens Lab. “Segnalata” non vuol dire che il furto è accertato, e non sostituisce una verifica con la polizia.|The list of stolen lenses is based on reports by Lens Lab users. “Reported” does not mean the theft is proven, and it does not replace a check with the police.
+Se invii un messaggio o una segnalazione, quello che scrivi passa da Web3Forms e arriva a noi per email. Lo usiamo solo per risponderti e per gestire la segnalazione. Per farlo cancellare, scrivici dalle Segnalazioni.|If you send a message or a report, what you write goes through Web3Forms and reaches us by email. We use it only to reply and to handle the report. To have it deleted, write to us from Feedback.

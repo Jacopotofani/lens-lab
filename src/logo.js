@@ -1,0 +1,9 @@
+/* ================= LOGO =================
+   Le due L di Lens Lab in Unbounded: una dritta e una capovolta, come due mani che inquadrano */
+const LD='M32.56 27V79.64L25.12 72.28H70V87H16V27Z';
+const mark=(c='')=>`<svg class="mk ${c}" viewBox="0 0 100 100" aria-hidden="true"><g class="la"><path transform="translate(-3 3)" fill="#e4b66c" d="${LD}"/></g><g class="lb"><path transform="translate(3 -3) rotate(180 50 50)" fill="#edebe7" d="${LD}"/></g></svg>`;
+const waitBtn=(b,t)=>{b.disabled=true;b.innerHTML=mark('go')+' '+esc(t)};
+/* benvenuto: solo alla prima apertura. Si chiude con un clic ovunque, con la rotella o con un tasto; poi parte il giro guidato */
+function welcome(then){const el=document.createElement('div');el.id='wel';el.innerHTML=`<div class="wb" role="dialog" aria-modal="true" aria-labelledby="wt" tabindex="-1">${mark()}<h2 id="wt">Organizza, confronta e valuta le tue lenti come un pro, nel modo più economico di sempre</h2><p>Stampi una carta per pochi centesimi e la fotografi a ogni diaframma. Lens Lab ti dice quanto è nitida ogni ottica, a quale diaframma rende di più e quali stanno bene insieme. Le foto restano sul tuo computer.</p><p class="mu">Clicca ovunque per cominciare</p></div>`;document.body.append(el);TR=el;el.firstChild.focus();let t0=Date.now(),done=false;
+ const end=e=>{if(done||(e?.type==='keydown'&&['Shift','Control','Alt','Meta'].includes(e.key)))return;if(e?.type!=='click'&&Date.now()-t0<500)return;done=true;e?.preventDefault?.();e?.stopPropagation?.();S.set.t_wel=1;keep();for(const k of['wheel','touchmove','keydown'])removeEventListener(k,end,true);el.classList.add('out');setTimeout(()=>{el.remove();TR=null;then?.()},260)};
+ el.addEventListener('click',end);addEventListener('wheel',end,{capture:true,passive:false});addEventListener('touchmove',end,{capture:true,passive:false});addEventListener('keydown',end,true)}

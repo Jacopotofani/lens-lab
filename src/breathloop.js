@@ -1,0 +1,23 @@
+/* ================= BREATHING COME FILMATO ================= */
+/* p va da 0 (fuoco minimo) a n-1 (infinito). Tra una foto e l'altra ingrandimento misurato e dissolvenza ricostruiscono il passaggio */
+const imgOf=u=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u});
+function breathDraw(x,w,h,I,C,p){const i=Math.min(I.length-1,Math.floor(p)),j=Math.min(I.length-1,i+1),t=p-i,z=C[i]+(C[j]-C[i])*t,a=Math.exp(z-C[i]),b=Math.exp(z-C[j]),put=(m,s,o)=>{x.globalAlpha=o;x.drawImage(m,w/2-w*s/2,h/2-h*s/2,w*s,h*s)};
+ if(a>=b){put(I[i],a,1);if(t>0)put(I[j],b,t)}else{put(I[j],b,1);put(I[i],a,1-t)}x.globalAlpha=1}
+const breathC=(L,n)=>L.breath?.c?.length===n?L.breath.c:Array(n).fill(0);
+const ease=t=>(1-Math.cos(Math.PI*t))/2;
+/* avvia i filmati presenti nella pagina; si fermano da soli quando il canvas sparisce */
+async function loops(){for(const c of document.querySelectorAll('canvas[data-loop]:not([data-on])')){c.dataset.on=1;const L=S.lenses.find(l=>l.id===c.dataset.loop),R=L?breathsOf(L):[];if(R.length<2)continue;try{const I=await Promise.all(R.map(r=>imgOf(r.img))),C=breathC(L,I.length),x=c.getContext('2d'),rg=c.parentElement.querySelector('[data-brg]'),bt=c.parentElement.querySelector('[data-bpl]');c.width=Math.min(960,I[0].naturalWidth);c.height=Math.round(c.width*I[0].naturalHeight/I[0].naturalWidth);x.imageSmoothingQuality='high';
+  let run=!matchMedia('(prefers-reduced-motion:reduce)').matches,T=0,last=0;const show=p=>{breathDraw(x,c.width,c.height,I,C,p);if(rg)rg.value=p},lab=()=>{if(bt)bt.textContent=tr1(run?'Pausa':'Riproduci')};
+  const f=t=>{if(!c.isConnected)return;if(run){T+=last?Math.min(60,t-last):0;const D=1500,k=(T/(D+250))%2,u=k<1?Math.min(1,k*(D+250)/D):1-Math.min(1,(k-1)*(D+250)/D);show(ease(u)*(I.length-1))}last=t;requestAnimationFrame(f)};show(0);lab();requestAnimationFrame(f);
+  if(rg)rg.oninput=()=>{run=false;lab();show(+rg.value)};if(bt)bt.onclick=()=>{run=!run;lab()}}catch(e){}}}
+
+/* ---- GIF animata scritta qui, senza librerie ---- */
+function palette(F){const m=new Map();for(const d of F)for(let i=0;i<d.length;i+=4*7){const k=(d[i]>>3)<<10|(d[i+1]>>3)<<5|d[i+2]>>3;m.set(k,(m.get(k)||0)+1)}let B=[[...m].map(([k,n])=>[(k>>10)*8+4,(k>>5&31)*8+4,(k&31)*8+4,n])];
+ while(B.length<255){let bi=-1,bv=0,ch=0;B.forEach((b,i)=>{if(b.length<2)return;for(let c=0;c<3;c++){let lo=255,hi=0,n=0;for(const q of b){if(q[c]<lo)lo=q[c];if(q[c]>hi)hi=q[c];n+=q[3]}const v=(hi-lo)*Math.pow(n,.35);if(v>bv){bv=v;bi=i;ch=c}}});if(bi<0)break;const b=B[bi].sort((p,q)=>p[ch]-q[ch]);let t=b.reduce((a,q)=>a+q[3],0)/2,i=0;while(i<b.length-2&&(t-=b[i][3])>0)i++;B.splice(bi,1,b.slice(0,i+1),b.slice(i+1))}
+ return B.map(b=>{const n=b.reduce((a,q)=>a+q[3],0);return[0,1,2].map(c=>Math.round(b.reduce((a,q)=>a+q[c]*q[3],0)/n))})}
+function lzw(px){const out=[];let buf=0,nb=0,block=[];const flush=()=>{if(block.length){out.push(block.length,...block);block=[]}},put=(c,s)=>{buf|=c<<nb;nb+=s;while(nb>=8){block.push(buf&255);buf>>>=8;nb-=8;if(block.length===255)flush()}};let D=new Map(),sz=9,nx=258;put(256,9);let p=px[0];
+ for(let i=1;i<px.length;i++){const k=p<<8|px[i],c=D.get(k);if(c!==undefined){p=c;continue}put(p,sz);if(nx<4096){D.set(k,nx);if(nx===1<<sz&&sz<12)sz++;nx++}else{put(256,sz);D=new Map();sz=9;nx=258}p=px[i]}put(p,sz);put(257,sz);if(nb)block.push(buf&255);flush();return out}
+async function breathGIF(L,W=480){const R=breathsOf(L),I=await Promise.all(R.map(r=>imgOf(r.img))),C=breathC(L,I.length),H=Math.round(W*I[0].naturalHeight/I[0].naturalWidth),[c,x]=mk(W,H),n=14,F=[];x.imageSmoothingQuality='high';for(let i=0;i<=n;i++){breathDraw(x,W,H,I,C,ease(i/n)*(I.length-1));F.push(x.getImageData(0,0,W,H).data);await new Promise(r=>setTimeout(r))}
+ const P=palette(F),LU=new Int16Array(32768).fill(-1),near=k=>{const r=(k>>10)*8+4,g=(k>>5&31)*8+4,b=(k&31)*8+4;let q=0,bd=1e9;for(let i=0;i<P.length;i++){const d=(P[i][0]-r)**2*2+(P[i][1]-g)**2*4+(P[i][2]-b)**2;if(d<bd){bd=d;q=i}}return q},u16=v=>[v&255,v>>8],out=[71,73,70,56,57,97,...u16(W),...u16(H),0xF7,0,0];for(let i=0;i<256;i++)out.push(...(P[i]||[0,0,0]));out.push(33,255,11,...[...'NETSCAPE2.0'].map(c=>c.charCodeAt(0)),3,1,0,0,0);
+ const Z=[];for(const d of F){const px=new Uint8Array(W*H);for(let i=0;i<px.length;i++){const k=(d[i*4]>>3)<<10|(d[i*4+1]>>3)<<5|d[i*4+2]>>3;let v=LU[k];if(v<0)v=LU[k]=near(k);px[i]=v}Z.push(Uint8Array.from(lzw(px)));await new Promise(r=>setTimeout(r))}
+ const parts=[Uint8Array.from(out)],seq=[...F.keys(),...[...F.keys()].slice(1,-1).reverse()];for(const i of seq)parts.push(Uint8Array.from([33,249,4,4,...u16(i===0||i===n?30:9),0,0,44,0,0,0,0,...u16(W),...u16(H),0,8]),Z[i],Uint8Array.from([0]));parts.push(Uint8Array.from([59]));return new Blob(parts,{type:'image/gif'})}
