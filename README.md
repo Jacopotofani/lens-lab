@@ -12,7 +12,7 @@ All your lenses in one place: photo, serial number, tags, mount, condition and s
 Type the name and, if the lens is one of the 937 on file, the record fills itself in: mount, aperture, weight, close focus and a short description. Where we found no source, the box stays empty.
 
 ## The best aperture
-Sharpness in the centre, edges and corners, microcontrast, contrast, chromatic aberration, distortion and vignetting. Each photo is measured against a perfect version of the same chart, with the same pixels.
+Sharpness in the centre, edges and corners, microcontrast, contrast, chromatic aberration and distortion. Vignetting is measured separately, from a photo of a plain white surface. Each photo is measured against a perfect version of the same chart, with the same pixels.
 
 ![Lens page with the score at each aperture](immagini/scheda.png)
 
