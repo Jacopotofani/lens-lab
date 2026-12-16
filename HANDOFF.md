@@ -1,7 +1,7 @@
 # Lens Lab 2: stato del progetto
 
 ## File
-- `index.html` (`lens-lab.html` in locale): l'app intera, un solo file senza librerie. Si pubblica così su GitHub Pages.
+- `lens-lab.html`: l'app intera, un solo file senza librerie. Si pubblica così su GitHub Pages.
 - 6 PDF delle carte (bianco e nero e colori, in A4, A3, 50x70). L'app genera gli stessi file.
 - Lo script Python della vecchia carta non serve più: la geometria sta solo nell'app, usata per PDF, monitor e riferimento.
 
@@ -70,6 +70,15 @@
 - `Lens Lab.html` nella cartella è un collegamento al sito, non una copia: aperta dal disco, una copia ha nel browser un archivio separato (origine `file://`). In Safari e Firefox il collegamento invita a usare Chrome o Edge.
 - Un sito non può impostare l'icona di file e cartelle su macOS: nella Guida c'è la procedura a mano.
 - Prove: `test/disk.py`, `test/upd.py`, `test/en2.py` (finestra di scelta simulata, Chromium).
+
+## Voti, manutenzione, upgrade, reference, filtri (versione 2.6.0)
+- `voti.js`: cinque voti calcolati al volo dalle misure salvate (`voti(r)`), quindi valgono anche per i test vecchi. `r.score` resta quello salvato; i punti mostrati sono `pts(r)`, che toglie fino al 10% per la vignettatura solo se misurata rispetto alla foto più chiusa della stessa serie (`vigOf`).
+- `media.js`: record `med` con `sec` = man, up, ref. Con `url` è un link o un video YouTube; senza `url` è un file video. Con la cartella collegata il file va direttamente su disco (resta in `MEM` solo durante la copia); senza cartella il limite è 200 MB. Lo zip dell'ottica salta i video oltre 200 MB, la condivisione salta tutti i file video e, senza la spunta, la manutenzione.
+- Ricerche: `NEED` (cosa cercare) ed `ENG` (siti). Si aprono in una finestra accanto, perché quei siti non si lasciano incorporare. `FLG` = tiraggi, per avvisare quando un adattatore è improbabile.
+- Il riproduttore (`stage`) sta fuori da `#app`, così `render` non lo interrompe. YouTube incorporato funziona solo dal sito, non da file aperti dal disco.
+- `filtri.js`: deposito `filters` (IndexedDB versione 4) e cartella `Filtri/`. Compatibilità con le ottiche dal campo `fth` (filetto filtri). I filtri non entrano negli zip condivisi.
+- Piè di pagina: `footHTML` nelle pagine e nel report, una riga in fondo al foglio del set. Le carte non ancora.
+- Prova: `test/med.py`.
 
 ## Versione Mac (dopo il test con foto vere)
 Stessa interfaccia dentro Tauri; da sostituire solo `save`, `rm`, `putFile`, `getFile`, `dl` con la scrittura in una cartella scelta dall'utente. La webapp resta.

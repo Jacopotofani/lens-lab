@@ -816,3 +816,127 @@ Pixel o megapixel|Pixels or megapixels
 8000x6000 oppure 48|8000x6000 or 48
 {} pixel, ognuno largo {} µm|{} pixels, each {} µm wide
 Scrivi i pixel come 8000x6000, oppure i megapixel come 48.|Type the pixels as 8000x6000, or the megapixels as 48.
+Voto complessivo|Overall score
+Voto complessivo a {}|Overall score at {}
+Nitidezza al centro|Centre sharpness
+Nitidezza ai bordi|Edge sharpness
+Nitidezza negli angoli|Corner sharpness
+Aberrazioni|Aberrations
+Vignettatura|Vignetting
+Voto nitidezza al centro|Centre sharpness score
+Voto nitidezza ai bordi|Edge sharpness score
+Voto nitidezza negli angoli|Corner sharpness score
+Voto aberrazioni|Aberrations score
+Voto vignettatura|Vignetting score
+Filetto filtri mm|Filter thread mm
+* Vignettatura provvisoria: comprende anche la luce sulla carta e non entra nel voto complessivo. Per misurarla davvero aggiungi una foto almeno due stop più chiusa.|* Provisional vignetting: it includes the light on the chart and does not affect the overall score. To measure it properly, add a photo stopped down at least two stops.
+Voti separati:|Separate scores:
+centro, bordi, angoli, aberrazioni e vignettatura, ognuno da 0 a 100. Per la nitidezza 100 equivale a due terzi del riferimento. Per le aberrazioni 0 vuol dire 4 pixel o più su una foto larga 6000. Per la vignettatura 0 vuol dire 3 stop o più. La scala è provvisoria.|centre, edges, corners, aberrations and vignetting, each from 0 to 100. For sharpness, 100 equals two thirds of the reference. For aberrations, 0 means 4 pixels or more in a photo 6000 pixels wide. For vignetting, 0 means 3 stops or more. The scale is provisional.
+Voto complessivo:|Overall score:
+35% centro, 30% bordi, 35% angoli (metà dei quali decisa dall’angolo peggiore). Poi toglie fino al 15% per le aberrazioni, fino al 10% per l’astigmatismo e fino al 10% per la vignettatura.|35% centre, 30% edges, 35% corners (half of it set by the worst corner). It then loses up to 15% for aberrations, up to 10% for astigmatism and up to 10% for vignetting.
+Vignettatura:|Vignetting:
+si misura rispetto alla foto più chiusa della stessa serie, così la luce sulla carta non conta. Serve una foto almeno due stop più chiusa.|measured against the most stopped-down photo in the same series, so the light on the chart does not count. It needs a photo stopped down at least two stops.
+Filtri|Filters
+Manutenzione|Maintenance
+Upgrade|Upgrade
+Reference|Reference
+Filetto filtri|Filter thread
+Filetto filtri (mm)|Filter thread (mm)
+Cerca online|Search online
+Parte da marca e modello. Puoi cambiare le parole prima di cercare.|Starts from brand and model. You can change the words before searching.
+Che cosa cerchi|What you are looking for
+Parole da cercare|Search words
+Smontaggio e pulizia|Disassembly and cleaning
+Parti di ricambio|Spare parts
+Ricambi da stampare in 3D|3D-printable parts
+Manuale di riparazione|Service manual
+Ghiera dentata|Follow focus gear
+Adattatore per {}|Adapter for {}
+Paraluce in metallo|Metal lens hood
+Step-up, esterno 80 mm|Step-up, 80 mm outside
+Step-up, esterno 95 mm|Step-up, 95 mm outside
+Altre modifiche|Other mods
+Video girati con questa ottica|Footage shot with this lens
+Prove e recensioni|Tests and reviews
+Foto di esempio|Sample photos
+Google Immagini|Google Images
+Serve per trovare la misura giusta.|Needed to find the right size.
+Manca il tipo di innesto: aggiungilo con Modifica per trovare l’adattatore giusto.|The mount type is missing: add it with Edit to find the right adapter.
+Tra {} e {} non c’è abbastanza spazio per un adattatore normale: è difficile trovarne uno.|There is not enough room between {} and {} for a normal adapter: one is hard to find.
+Video e link|Videos and links
+Tutorial di smontaggio, schemi, venditori di ricambi: incolla il link e lo ritrovi qui.|Disassembly tutorials, diagrams, parts sellers: paste the link and find it here.
+Salvati|Saved
+Ghiere, adattatori e modifiche che vuoi tenere a portata di mano.|Gears, adapters and mods you want to keep at hand.
+Video di riferimento|Reference videos
+Quello che hai girato con questa ottica, oppure un video di YouTube da tenere come riferimento.|What you shot with this lens, or a YouTube video to keep as a reference.
+Incolla un link, anche di YouTube|Paste a link, YouTube included
+Link da salvare|Link to save
+Salva il link|Save link
+Aggiungi un video dal computer|Add a video from your computer
+I video si salvano nella cartella sul computer: attiva “Archivia sul computer”. Nel browser entrano solo file fino a 200 MB.|Videos are saved in the folder on your computer: turn on “Store on this computer”. The browser only takes files up to 200 MB.
+In questo browser entrano solo video fino a 200 MB.|This browser only takes videos up to 200 MB.
+Titolo|Title
+Impostazioni di ripresa|Shooting settings
+Impostazioni di ripresa: 4K 25p, f/2.8, ISO 800, profilo|Shooting settings: 4K 25p, f/2.8, ISO 800, profile
+Appunti|Notes
+Che cosa hai fatto e quando: pulizia, grasso, olio, pezzi cambiati.|What you did and when: cleaning, grease, oil, replaced parts.
+Misure, modifiche fatte, cosa manca.|Measurements, mods done, what is missing.
+Incolla un indirizzo completo, per esempio https://www.youtube.com/…|Paste a full address, for example https://www.youtube.com/…
+Questo link è già salvato qui.|This link is already saved here.
+Link salvato.|Link saved.
+Video di YouTube|YouTube video
+Ricollega prima la cartella: i video si salvano lì.|Reconnect the folder first: videos are saved there.
+Preparo il video…|Preparing the video…
+Video aggiunti: {}.|Videos added: {}.
+La copia nella cartella continua in sottofondo: non chiudere la pagina finché vedi “Salvo…”.|Copying to the folder continues in the background: do not close the page while you see “Saving…”.
+Questo browser non riesce a leggere almeno un video: lo conserva, ma potrebbe non riprodurlo.|This browser cannot read at least one video: it keeps the file but may not play it.
+{}: usa MP4, MOV o WebM.|{}: use MP4, MOV or WebM.
+{}: troppo grande per il browser, attiva “Archivia sul computer”.|{}: too large for the browser, turn on “Store on this computer”.
+{}: video non salvato, spazio esaurito.|{}: video not saved, out of space.
+{}: scheda non salvata.|{}: record not saved.
+Apri su YouTube|Open on YouTube
+Non trovo il file di questo video nella cartella.|I cannot find this video file in the folder.
+Il video è nella cartella sul computer: ricollegala per vederlo.|The video is in the folder on your computer: reconnect it to watch.
+Questo browser non riproduce il formato del video. Il file è al sicuro: aprilo dalla cartella, oppure esportalo in H.264.|This browser cannot play this video format. The file is safe: open it from the folder, or export it as H.264.
+ND fisso|Fixed ND
+ND variabile|Variable ND
+ND graduato|Graduated ND
+Polarizzatore|Polariser
+Diffusione|Diffusion
+UV o protezione|UV or protection
+Taglio IR|IR cut
+Altro effetto|Other effect
+si avvita|screws on
+con anello step-up {} mm|with a {} mm step-up ring
+I tuoi filtri su questa ottica|Your filters on this lens
+Scrivi il filetto filtri nella scheda, con Modifica, per sapere quali si montano.|Enter the filter thread in the record, with Edit, to see which ones fit.
+Nessun filtro in archivio si monta su {} mm.|No filter in your archive fits {} mm.
+Chiudi senza salvare|Close without saving
+Chiudi il filtro|Close the filter
+Modifica filtro|Edit filter
+Nuovo filtro|New filter
+Diametro (mm) o formato|Diameter (mm) or format
+Intensità|Strength
+1/4, ND 0.9, 2-5 stop|1/4, ND 0.9, 2-5 stops
+Salva e aggiungi immagini|Save and add images
+Misura|Size
+Immagini|Images
+Il filtro e qualche foto fatta con e senza. La prima è la copertina.|The filter and a few photos taken with and without it. The first one is the cover.
+immagine {}|image {}
+Copertina|Cover
+Aggiungi immagini|Add images
+Ottiche su cui si monta|Lenses it fits
+Si calcola per i filtri a vite: scrivi il diametro in millimetri.|Worked out for screw-in filters: enter the diameter in millimetres.
+Nessuna, per ora. Scrivi il filetto filtri nelle schede delle ottiche.|None for now. Enter the filter thread in your lens records.
+Aggiungi il tuo primo filtro|Add your first filter
+Un archivio con le immagini, senza voti.|An archive with images, no scores.
+Aggiungi filtro|Add filter
+Filtra l’archivio|Filter the archive
+Nessun filtro con queste scelte.|No filters match these choices.
+Scarica una copia (.json)|Download a copy (.json)
+Scrivi almeno la marca o il modello.|Enter at least the brand or the model.
+Il massimo è {} immagini: ne ho aggiunte {}.|The maximum is {} images: I added {}.
+Filtri importati: {}.|Filters imported: {}.
+Seriali, condizioni, manutenzione, foto dell’ottica, note e metadati completi|Serials, condition, maintenance, lens photos, notes and full metadata
+I file video non entrano nello .zip. I link sì.|Video files are not included in the .zip. Links are.
+Le ricerche online aprono il sito che scegli, e quel sito vede le parole che cerchi. Per i video di YouTube, titolo e anteprima arrivano da YouTube.|Online searches open the site you choose, and that site sees your search words. For YouTube videos, title and preview come from YouTube.
