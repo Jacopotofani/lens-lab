@@ -11,6 +11,8 @@ Tutte le ottiche in un posto: foto, seriale, tag, innesto, condizioni e punteggi
 
 ![Galleria delle ottiche con punteggio e diaframma migliore](immagini/zaino.png)
 
+Scrivi il nome: se l'ottica è tra le 937 in elenco, la scheda si compila da sola con innesto, apertura, peso, fuoco minimo e una breve descrizione. Dove non abbiamo trovato una fonte, la casella resta vuota.
+
 ## Il diaframma migliore
 Nitidezza al centro, ai bordi e agli angoli, aberrazione, distorsione e vignettatura. Ogni foto è misurata contro una versione perfetta della stessa carta, con gli stessi pixel.
 
@@ -32,6 +34,9 @@ Scegli le ottiche per un lavoro e guarda se stanno bene insieme: bokeh, controlu
 Quanto cambia l'inquadratura quando sposti il fuoco, da 0 a 100%, con un'animazione da scaricare.
 
 ![Breathing di un'ottica](immagini/breathing.png)
+
+## Manutenzione e modding
+Guide per le riparazioni, ricambi, adattatori e video di esempio per ogni ottica, più i tuoi appunti. Scrivi le misure e scarichi la ghiera follow focus da stampare in 3D. I filtri hanno una pagina a parte, e l'app ti dice su quali ottiche si montano. Riparazioni e modifiche sono sotto la tua responsabilità.
 
 <sub>Le immagini vengono dalla demo: ottiche e risultati sono inventati.</sub>
 

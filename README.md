@@ -9,6 +9,8 @@ All your lenses in one place: photo, serial number, tags, mount, condition and s
 
 ![Lens gallery with score and best aperture](immagini/zaino.png)
 
+Type the name and, if the lens is one of the 937 on file, the record fills itself in: mount, aperture, weight, close focus and a short description. Where we found no source, the box stays empty.
+
 ## The best aperture
 Sharpness in the centre, edges and corners, chromatic aberration, distortion and vignetting. Each photo is measured against a perfect version of the same chart, with the same pixels.
 
@@ -30,6 +32,9 @@ Pick the lenses for a job and see whether they match: bokeh, flare, sharpness an
 How much the framing changes when you pull focus, from 0 to 100%, with an animation you can download.
 
 ![Breathing of a lens](immagini/breathing.png)
+
+## Look after it, and modify it
+Repair guides, spare parts, adapters and example videos for each lens, plus your own notes. Enter the measurements and download a follow focus gear to print in 3D. Filters have their own page, and the app tells you which lenses they fit. Repairs and modifications are at your own risk.
 
 <sub>Images come from the demo: lenses and results are invented.</sub>
 
