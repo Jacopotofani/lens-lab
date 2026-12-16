@@ -46,10 +46,6 @@ Photos and results live in your browser or, with Chrome and Edge, in a folder on
 ## Where we are
 This is a trial version. Measurements have been checked on simulated photos, not yet on an optical bench, and the scoring scale is provisional. If something looks wrong, tell us from the Guide page in the app.
 
-<details><summary>For developers</summary>
+Unbounded typeface, SIL Open Font License (`licenze/Unbounded-OFL.txt`).
 
-Sources are in `src`. `python3 build.py` rebuilds `index.html`, a single file with no libraries. Raise `VERSIONE` in `build.py` at each release. Project notes are in `HANDOFF.md` (in Italian).
-
-Unbounded typeface, SIL Open Font License (`src/licenze/Unbounded-OFL.txt`).
-
-</details>
+© Jacopo Tofani. All rights reserved: no copying, modification or redistribution without written permission.

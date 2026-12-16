@@ -48,10 +48,6 @@ Foto e risultati stanno nel tuo browser o, con Chrome ed Edge, in una cartella d
 ## A che punto siamo
 È una versione di prova. Le misure sono state controllate con foto simulate, non ancora con un banco ottico, e la scala dei punteggi è provvisoria. Se qualcosa non torna, scrivilo dalla Guida dell'app.
 
-<details><summary>Per chi modifica il codice</summary>
+Carattere Unbounded, licenza SIL Open Font License (`licenze/Unbounded-OFL.txt`).
 
-I sorgenti sono in `src`. `python3 build.py` ricrea `index.html`, un solo file senza librerie. A ogni pubblicazione alza `VERSIONE` in `build.py`. Le note di progetto sono in `HANDOFF.md`.
-
-Carattere Unbounded, licenza SIL Open Font License (`src/licenze/Unbounded-OFL.txt`).
-
-</details>
+© Jacopo Tofani. Tutti i diritti riservati: vietato copiare, modificare o ridistribuire senza permesso scritto.
