@@ -35,7 +35,6 @@ Alto destra|Top right
 Alto sinistra|Top left
 Basso destra|Bottom right
 Basso sinistra|Bottom left
-Altra macchina: scrivo io i dati|Other camera: I will type the data
 Altre note|Other notes
 Analizza {} foto|Analyse {} photos
 Analizzate {} foto su {}.|Photos analysed: {} of {}.
@@ -630,7 +629,6 @@ Preparo l’archivio…|Preparing the archive…
 Archivio collegato alla cartella {}.|Archive connected to the folder {}.
 Ottiche lette dalla cartella: {}.|Lenses read from the folder: {}.
 Schede non leggibili: {}.|Unreadable records: {}.
-Cartella scollegata. I file sul computer restano dove sono; da ora Lens Lab salva solo nel browser.|Folder disconnected. The files on your computer stay where they are; from now on Lens Lab saves only in the browser.
 Salvato nella cartella {}: {}|Saved in the folder {}: {}
 Non trovo la cartella “archivio”. Estrai tutto lo .zip e apri “Apri Lens Lab.html” dalla cartella estratta.|The “archivio” folder is missing. Extract the whole .zip and open “Apri Lens Lab.html” from the extracted folder.
 Condividi|Share
@@ -791,3 +789,30 @@ Confronta marca e modello con la tua: ottiche diverse possono avere lo stesso nu
 Se marca o modello sono diversi, quasi certamente è un’altra ottica.|If brand or model are different, it is almost certainly another lens.
 Ho trovato un’ottica segnalata, codice|I found a reported lens, code
 Completa almeno marca, modello e numero di serie.|Fill in at least brand, model and serial number.
+Non è in elenco: la aggiungo io|Not in the list: I will add it
+Le tue macchine|Your cameras
+Aggiungi la tua macchina|Add your camera
+Vale per telefoni, compatte, videocamere. La trovi nella scheda tecnica: se conosci solo il formato del sensore, sceglilo e le misure si compilano da sole.|For phones, compacts, camcorders. Check the spec sheet: if you only know the sensor format, choose it and the measurements fill in by themselves.
+Formato del sensore|Sensor format
+scrivo io le misure|I will type the measurements
+Altezza sensore (mm)|Sensor height (mm)
+Aggiungi all’elenco|Add to the list
+Togli dall’elenco|Remove from the list
+Servono il nome e la larghezza del sensore in millimetri.|The name and the sensor width in millimetres are needed.
+Questa macchina è già in elenco.|This camera is already in the list.
+Aggiungi prima la tua macchina all’elenco.|Add your camera to the list first.
+Foto rimpicciolita o ricompressa ({} pixel): i punti non sarebbero veri. Usa il file originale della macchina, passato via cavo, scheda o AirDrop, non WhatsApp o social.|Resized or recompressed photo ({} pixels): the score would not be real. Use the original file from the camera, via cable, card or AirDrop, not WhatsApp or social media.
+Anteprima: ricollega la cartella per vedere l’originale.|Preview: reconnect the folder to see the original.
+L’originale è nella cartella sul computer: ricollegala dallo zaino.|The original is in the folder on your computer: reconnect it from the bag.
+Cartella scollegata. I file sul computer restano dove sono, comprese le foto originali; da ora Lens Lab salva solo nel browser.|Folder disconnected. The files on your computer stay where they are, including the original photos; from now on Lens Lab saves only in the browser.
+Su Google Drive (da ogni computer)|On Google Drive (from any computer)
+Se usi Google Drive per desktop, crea la cartella “Lens Lab” dentro Il mio Drive, che trovi nella barra laterale del Finder. Da un altro computer entri nel sito, scegli la stessa cartella e ritrovi tutto.|If you use Google Drive for desktop, create the “Lens Lab” folder inside My Drive, which you find in the Finder sidebar. On another computer open the site, choose the same folder and everything is there.
+Con Google Drive|With Google Drive
+Serve Google Drive per desktop. Scegli una cartella dentro Il mio Drive: l’archivio ti segue su ogni computer.|You need Google Drive for desktop. Choose a folder inside My Drive: your archive follows you on every computer.
+Usalo da un computer alla volta. Quando cambi computer, aspetta che Drive abbia finito di sincronizzare, poi ricarica la pagina.|Use it from one computer at a time. When you switch computer, wait until Drive has finished syncing, then reload the page.
+Le foto originali stanno solo nella cartella: prima di spegnere, controlla che Drive le abbia caricate tutte.|The original photos are only in the folder: before shutting down, check that Drive has uploaded them all.
+L’originale è nella cartella ma non si apre. Se usi Drive, controlla internet e che Drive sia attivo.|The original is in the folder but does not open. If you use Drive, check your connection and that Drive is running.
+Pixel o megapixel|Pixels or megapixels
+8000x6000 oppure 48|8000x6000 or 48
+{} pixel, ognuno largo {} µm|{} pixels, each {} µm wide
+Scrivi i pixel come 8000x6000, oppure i megapixel come 48.|Type the pixels as 8000x6000, or the megapixels as 48.

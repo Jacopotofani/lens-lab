@@ -57,6 +57,10 @@
 - `disk.js`: casella "Archivia sul computer" (solo Chrome ed Edge, API `showDirectoryPicker`). Il browser resta la copia di lavoro, la cartella è lo specchio: `Ottiche/<ottica>/{scheda.json, foto.jpg, report.html, risultati.csv, originali/}`, `Set/`, `Report/`, `Carte da stampare/`, `Condivisi/`, `Lens Lab.html`, `Icona Lens Lab.png`. Al collegamento vince la scheda con `mt` più recente; le foto si sommano, tranne quelle eliminate (`L.rmv`, `S.set.gone`).
 - `share.js`: zip con `Apri Lens Lab.html` e `archivio/`. In modo `SHARE` non si modificano le ottiche; i set del destinatario stanno in localStorage e si rimandano con "Rimanda la scelta" (.json), da importare nello zaino. Senza la spunta su seriali e metadati vengono tolti seriali, condizioni, note ed EXIF. Restano nomi dei file e anteprime.
 - Velo sui neri: `edSave` salva le zone e misura subito la foto tracciata (`L.roi.ref`), poi rimisura le altre. `retrace` riapre l'ultima foto dall'archivio. Una sola zona per tipo.
+- Cartella su Google Drive: `mergeOut` rilegge la scheda prima di scriverla e unisce le foto aggiunte da un altro computer. Gli originali si cancellano dalla cartella solo se sono in `L.rmv`. Se un'ottica cambia nome, la vecchia cartella si toglie solo dopo aver ricopiato e confrontato ogni originale.
+- `mycams.js`: macchine aggiunte a mano (`S.set.cams`, e `Macchine.json` nella cartella).
+- `diskClean`: con la cartella collegata toglie gli originali dal browser, ma solo dopo averli riletti dal disco e confrontati byte per byte. Nel browser restano dati e anteprime.
+- Foto sotto 1900 pixel di lato o passate da WhatsApp: niente punteggio.
 - `gallery.js`: foto dell'ottica (record `gal`, massimo 12, mai nello zaino) e stato a più voci (`L.cos`, chiavi separate da spazio; le voci in contraddizione si escludono). Se si condivide senza seriali e condizioni, foto e stato restano fuori.
 - `update.js`: versione, aggiornamenti, responsabilità.
 - `count.js`: visite e funzioni usate, su lenslab.goatcounter.com. Solo dal sito pubblicato, mai dalle copie o dagli zip condivisi. `#non-contare` nell'indirizzo esclude quel browser, `#conta` lo riattiva.

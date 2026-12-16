@@ -105,7 +105,7 @@ function dE(p,q){const R=Math.PI/180,[L1,a1,b1]=p,[L2,a2,b2]=q,Cm=(Math.hypot(a1
 
 /* ---- analisi completa di una foto ----
    opt: {chart:'auto'|'bn/a4'..., curve:'srgb'|'lin'|'grigi', mon:{w,h,diag}} */
-async function analyzeChart(file,opt){const im=await load(file),warn=[],bad=[];
+async function analyzeChart(file,opt){const im=await load(file),warn=[],bad=[];if(Math.max(im.w,im.h)<1900||/whatsapp/i.test(file.name||''))bad.push(`Foto rimpicciolita o ricompressa (${im.w}×${im.h} pixel): i punti non sarebbero veri. Usa il file originale della macchina, passato via cavo, scheda o AirDrop, non WhatsApp o social.`);
  DEC=Float32Array.from({length:256},(_,i)=>opt.curve==='lin'?i/255:s2l(i/255));
  const det=detect(im);let H=det.H,m=hmap(H);
  const code=readCode(im,m);let chart;if(opt.chart!=='auto'){const[t,f]=opt.chart.split('/');chart={type:t,fmt:f};if(code&&(code.type!==t||code.fmt!==f)){warn.push(`Avevi scelto ${TYPES[t]} ${FMT[f].n}, ma il codice sulla carta dice ${TYPES[code.type]} ${FMT[code.fmt].n}: ho usato il codice.`);chart=code}}
