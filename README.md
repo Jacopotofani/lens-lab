@@ -41,6 +41,12 @@ Repair guides, spare parts, adapters and example videos for each lens, plus your
 ## Dust on the sensor
 Two photos of the sky at f/22: the app overlays them and circles in red the specks and fibres they share.
 
+## Crop and anamorphics
+Pick a lens and a camera: Lens Lab draws the area the lens covers and the sensor, and tells you the crop. Anamorphic lenses get widened charts from 1.33× to 2×.
+
+## Shared results
+If you want, send a lens report to the team, with your consent. After a check it joins the archive, and anyone who adds the same lens finds the results.
+
 ## Getting started
 1. Print a chart from the [`carte`](carte) folder: A4, A3 or 50×70 cm, black and white (`bianco-nero`) or colour (`colori`). From the app you can add your business logo. A monitor works too.
 2. Photograph it at every aperture, keeping the same framing.
