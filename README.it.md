@@ -4,14 +4,14 @@
 
 Stampi una carta, la fotografi a ogni diaframma e scopri come si comporta davvero la tua ottica. Bastano la tua macchina e una copisteria. Lens Lab funziona nel browser, senza installare niente e senza account.
 
-<sub>Le schermate sono in inglese: l'app si apre nella lingua del tuo browser, italiano o inglese.</sub>
+<sub>Le schermate sono in inglese: l'app si apre in italiano dall'Italia e in inglese dagli altri Paesi. Dalla rotella scegli tra nove lingue; francese, spagnolo, tedesco, portoghese, russo, giapponese e cinese sono tradotte in parte.</sub>
 
 ## Il tuo zaino
 Tutte le ottiche in un posto: foto, seriale, tag, innesto, condizioni e punteggio.
 
 ![Galleria delle ottiche con punteggio e diaframma migliore](immagini/zaino.png)
 
-Scrivi il nome: se l'ottica è tra le 937 in elenco, la scheda si compila da sola con innesto, apertura, peso, fuoco minimo e una breve descrizione. Dove non abbiamo trovato una fonte, la casella resta vuota.
+Scrivi il nome: se l'ottica è tra le 1157 in elenco, la scheda si compila da sola con innesto, apertura, peso, fuoco minimo e una breve descrizione. Dove non abbiamo trovato una fonte, la casella resta vuota.
 
 ## Il diaframma migliore
 Nitidezza al centro, ai bordi e agli angoli, microcontrasto, contrasto, aberrazione e distorsione. La vignettatura si misura a parte, con la foto di una superficie bianca. Ogni foto è misurata contro una versione perfetta della stessa carta, con gli stessi pixel.
@@ -40,8 +40,11 @@ Guide per le riparazioni, ricambi, adattatori e video di esempio per ogni ottica
 
 <sub>Le immagini vengono dalla demo: ottiche e risultati sono inventati.</sub>
 
+## Polvere sul sensore
+Due foto del cielo a f/22: l'app le sovrappone e cerchia in rosso i granelli e i pelucchi in comune.
+
 ## Come si comincia
-1. Stampa una carta dalla cartella [`carte`](carte) in A4, A3 o 50×70, in bianco e nero o a colori. Va bene anche un monitor.
+1. Stampa una carta dalla cartella [`carte`](carte) in A4, A3 o 50×70, in bianco e nero o a colori. Dall'app puoi aggiungere il logo della tua attività. Va bene anche un monitor.
 2. Fotografala a ogni diaframma, con lo stesso inquadramento.
 3. Apri [Lens Lab](https://jacopotofani.github.io/lens-lab/) e carica le foto.
 

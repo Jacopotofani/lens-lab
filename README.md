@@ -2,14 +2,14 @@
 
 <p align="center"><b><a href="https://jacopotofani.github.io/lens-lab/">Open Lens Lab</a></b> &nbsp;|&nbsp; <b><a href="https://jacopotofani.github.io/lens-lab/demo.html">See the demo</a></b> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a></p>
 
-Print a chart, photograph it at every aperture and see how your lens really behaves. All you need is your camera and a copy shop. Lens Lab runs in your browser, in English or Italian, with nothing to install and no account.
+Print a chart, photograph it at every aperture and see how your lens really behaves. All you need is your camera and a copy shop. Lens Lab runs in your browser, in English, Italian and, in part, seven more languages, with nothing to install and no account.
 
 ## Your bag
 All your lenses in one place: photo, serial number, tags, mount, condition and score.
 
 ![Lens gallery with score and best aperture](immagini/zaino.png)
 
-Type the name and, if the lens is one of the 937 on file, the record fills itself in: mount, aperture, weight, close focus and a short description. Where we found no source, the box stays empty.
+Type the name and, if the lens is one of the 1157 on file, the record fills itself in: mount, aperture, weight, close focus and a short description. Where we found no source, the box stays empty.
 
 ## The best aperture
 Sharpness in the centre, edges and corners, microcontrast, contrast, chromatic aberration and distortion. Vignetting is measured separately, from a photo of a plain white surface. Each photo is measured against a perfect version of the same chart, with the same pixels.
@@ -38,8 +38,11 @@ Repair guides, spare parts, adapters and example videos for each lens, plus your
 
 <sub>Images come from the demo: lenses and results are invented.</sub>
 
+## Dust on the sensor
+Two photos of the sky at f/22: the app overlays them and circles in red the specks and fibres they share.
+
 ## Getting started
-1. Print a chart from the [`carte`](carte) folder: A4, A3 or 50×70 cm, black and white (`bianco-nero`) or colour (`colori`). A monitor works too.
+1. Print a chart from the [`carte`](carte) folder: A4, A3 or 50×70 cm, black and white (`bianco-nero`) or colour (`colori`). From the app you can add your business logo. A monitor works too.
 2. Photograph it at every aperture, keeping the same framing.
 3. Open [Lens Lab](https://jacopotofani.github.io/lens-lab/) and load the photos.
 
