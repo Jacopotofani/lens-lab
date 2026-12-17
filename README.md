@@ -38,14 +38,14 @@ Repair guides, spare parts, adapters and example videos for each lens, plus your
 
 <sub>Images come from the demo: lenses and results are invented.</sub>
 
-## Dust on the sensor
-Two photos of the sky at f/22: the app overlays them and circles in red the specks and fibres they share.
+## Sensor check
+Three checks on your camera sensor. Two photos of the sky reveal dust, two photos in the dark reveal dead pixels. From an original photo you can read the shutter count, with many Sony, Nikon and Fujifilm cameras and a few Canon ones.
 
 ## Crop and anamorphics
 Pick a lens and a camera: Lens Lab draws the area the lens covers and the sensor, and tells you the crop. Anamorphic lenses get widened charts from 1.33× to 2×.
 
 ## Shared results
-If you want, send a lens report to the team, with your consent. After a check it joins the archive, and anyone who adds the same lens finds the results.
+If you want, send a lens report to the team, with your consent. After a check it joins the archive, and anyone who adds the same lens sees the average of everyone’s scores, without the tests that are too far off.
 
 ## Getting started
 1. Print a chart from the [`carte`](carte) folder: A4, A3 or 50×70 cm, black and white (`bianco-nero`) or colour (`colori`). From the app you can add your business logo. A monitor works too.

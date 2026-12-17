@@ -40,14 +40,14 @@ Guide per le riparazioni, ricambi, adattatori e video di esempio per ogni ottica
 
 <sub>Le immagini vengono dalla demo: ottiche e risultati sono inventati.</sub>
 
-## Polvere sul sensore
-Due foto del cielo a f/22: l'app le sovrappone e cerchia in rosso i granelli e i pelucchi in comune.
+## Sensor check
+Tre controlli sul sensore della tua macchina. Con due foto del cielo trovi la polvere, con due foto al buio i pixel bruciati. Da una foto originale leggi quanti scatti ha fatto, con molte Sony, Nikon e Fujifilm e alcune Canon.
 
 ## Crop e anamorfiche
 Scegli un’ottica e una macchina: Lens Lab disegna l’area coperta e il sensore, e ti dice quanto croppa. Per le ottiche anamorfiche ci sono carte allargate da 1,33× a 2×.
 
 ## Risultati condivisi
-Se vuoi, mandi il report di un’ottica al team, con il tuo consenso. Dopo un controllo entra nell’archivio, e chi aggiunge la stessa ottica trova già i risultati.
+Se vuoi, mandi il report di un’ottica al team, con il tuo consenso. Dopo un controllo entra nell’archivio, e chi aggiunge la stessa ottica vede la media dei voti di tutti, senza i test troppo lontani dagli altri.
 
 ## Come si comincia
 1. Stampa una carta dalla cartella [`carte`](carte) in A4, A3 o 50×70, in bianco e nero o a colori. Dall'app puoi aggiungere il logo della tua attività. Va bene anche un monitor.
