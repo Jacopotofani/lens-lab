@@ -44,6 +44,9 @@ Three checks on your camera sensor. Two photos of the sky reveal dust, two photo
 ## Crop and anamorphics
 Pick a lens and a camera: Lens Lab draws the area the lens covers and the sensor, and tells you the crop. Anamorphic lenses get widened charts from 1.33× to 2×.
 
+## Your archive in a link
+Choose the lenses and what to include: Lens Lab puts a copy on your Google Drive and gives you a link. Whoever opens it sees everything, read-only, on a phone too.
+
 ## Shared results
 If you want, send a lens report to the team, with your consent. After a check it joins the archive, and anyone who adds the same lens sees the average of everyone’s scores, without the tests that are too far off.
 

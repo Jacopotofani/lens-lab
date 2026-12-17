@@ -46,6 +46,9 @@ Tre controlli sul sensore della tua macchina. Con due foto del cielo trovi la po
 ## Crop e anamorfiche
 Scegli un’ottica e una macchina: Lens Lab disegna l’area coperta e il sensore, e ti dice quanto croppa. Per le ottiche anamorfiche ci sono carte allargate da 1,33× a 2×.
 
+## Il tuo archivio in un link
+Scegli le ottiche e che cosa includere: Lens Lab mette una copia sul tuo Google Drive e ti dà un link. Chi lo apre vede tutto in sola lettura, anche dal telefono.
+
 ## Risultati condivisi
 Se vuoi, mandi il report di un’ottica al team, con il tuo consenso. Dopo un controllo entra nell’archivio, e chi aggiunge la stessa ottica vede la media dei voti di tutti, senza i test troppo lontani dagli altri.
 
