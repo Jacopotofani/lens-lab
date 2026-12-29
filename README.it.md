@@ -11,7 +11,7 @@ Tutte le ottiche in un posto: foto, seriale, tag, innesto, condizioni e punteggi
 
 ![Galleria delle ottiche con punteggio e diaframma migliore](immagini/zaino.png)
 
-Scrivi il nome: se l'ottica è tra le 1157 in elenco, la scheda si compila da sola con innesto, apertura, peso, fuoco minimo e una breve descrizione. Dove non abbiamo trovato una fonte, la casella resta vuota.
+Scrivi il nome: se l'ottica è tra le 1411 in elenco, la scheda si compila da sola con innesto, apertura, peso, fuoco minimo e una breve descrizione. Dove non abbiamo trovato una fonte, la casella resta vuota.
 
 ## Il diaframma migliore
 Nitidezza al centro, ai bordi e agli angoli, microcontrasto, contrasto, aberrazione e distorsione. La vignettatura si misura a parte, con la foto di una superficie bianca. Ogni foto è misurata contro una versione perfetta della stessa carta, con gli stessi pixel.
