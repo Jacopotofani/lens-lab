@@ -1,8 +1,8 @@
-<p align="center"><a href="https://jacopotofani.github.io/lens-lab/"><img src="immagini/copertina.png" alt="Lens Lab: organizza, confronta e valuta le tue lenti come un pro" width="100%"></a></p>
+<p align="center"><a href="https://knowyourlens.com/"><img src="immagini/copertina.png" alt="KYL: organizza, confronta e valuta le tue lenti come un pro" width="100%"></a></p>
 
-<p align="center"><b><a href="https://jacopotofani.github.io/lens-lab/">Apri Lens Lab</a></b> &nbsp;|&nbsp; <b><a href="https://jacopotofani.github.io/lens-lab/demo.html">Guarda la demo</a></b> &nbsp;|&nbsp; <a href="README.md">English</a></p>
+<p align="center"><b><a href="https://knowyourlens.com/">Apri KYL</a></b> &nbsp;|&nbsp; <b><a href="https://knowyourlens.com/demo.html">Guarda la demo</a></b> &nbsp;|&nbsp; <a href="README.md">English</a></p>
 
-Stampi una carta, la fotografi a ogni diaframma e scopri come si comporta davvero la tua ottica. Bastano la tua macchina e una copisteria. Lens Lab funziona nel browser, senza installare niente e senza account.
+Stampi una carta, la fotografi a ogni diaframma e scopri come si comporta davvero la tua ottica. Bastano la tua macchina e una copisteria. KYL funziona nel browser, senza installare niente e senza account.
 
 <sub>Le schermate sono in inglese: l'app si apre in italiano dall'Italia e in inglese dagli altri Paesi. Dalla rotella scegli tra nove lingue; francese, spagnolo, tedesco, portoghese, russo, giapponese e cinese sono tradotte in parte.</sub>
 
@@ -44,18 +44,18 @@ Guide per le riparazioni, ricambi, adattatori e video di esempio per ogni ottica
 Tre controlli sul sensore della tua macchina. Con due foto del cielo trovi la polvere, con due foto al buio i pixel bruciati. Da una foto originale leggi quanti scatti ha fatto, con molte Sony, Nikon e Fujifilm e alcune Canon.
 
 ## Crop e anamorfiche
-Scegli un’ottica e una macchina: Lens Lab disegna l’area coperta e il sensore, e ti dice quanto croppa. Per le ottiche anamorfiche ci sono carte allargate da 1,33× a 2×.
+Scegli un’ottica e una macchina: KYL disegna l’area coperta e il sensore, e ti dice quanto croppa. Per le ottiche anamorfiche ci sono carte allargate da 1,33× a 2×.
 
 ## Il tuo archivio in un link
-Scegli le ottiche e che cosa includere: Lens Lab mette una copia sul tuo Google Drive e ti dà un link. Chi lo apre vede tutto in sola lettura, anche dal telefono.
+Scegli le ottiche e che cosa includere: KYL mette una copia sul tuo Google Drive e ti dà un link. Chi lo apre vede tutto in sola lettura, anche dal telefono.
 
 ## Risultati condivisi
 Se vuoi, mandi il report di un’ottica al team, con il tuo consenso. Dopo un controllo entra nell’archivio, e chi aggiunge la stessa ottica vede la media dei voti di tutti, senza i test troppo lontani dagli altri.
 
 ## Come si comincia
-1. Stampa una carta dalla cartella [`carte`](carte) in A4, A3 o 50×70, in bianco e nero o a colori. Dall'app puoi aggiungere il logo della tua attività. Va bene anche un monitor.
+1. Scarica una chart KYL K1 dall'app (Carte da stampare): A4, A3, 50×70 o 70×100, in bianco e nero o a colori, con il tuo logo o un tuo testo se vuoi. Ogni download è una stampa nuova con il suo identificativo. Va bene anche un monitor.
 2. Fotografala a ogni diaframma, con lo stesso inquadramento.
-3. Apri [Lens Lab](https://jacopotofani.github.io/lens-lab/) e carica le foto.
+3. Apri [KYL](https://knowyourlens.com/) e carica le foto.
 
 ![Le carte da stampare](immagini/carte.png)
 

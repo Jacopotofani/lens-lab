@@ -1,0 +1,65 @@
+# KYL – Know Your Lens, configurazione del sito su Aruba (Apache 2.4). Va nella radice del sito come «.htaccess».
+# 2.55.2: cache, tipi dei file, compressione e file nascosti. 2.55.3: CORS solo per le risorse che servono alle copie aperte dal computer.
+# NESSUN redirect in questo file (il passaggio a https è già attivo dal pannello Aruba; www, knowyourlens.it e vecchio sito si decidono a parte).
+# Su GitHub Pages questo file è ignorato.
+
+Options -Indexes
+DirectoryIndex index.html
+
+# file nascosti (.git, .github, .DS_Store…) mai serviti
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+
+AddDefaultCharset utf-8
+AddType text/html .html
+AddType application/javascript .js
+AddType application/json .json
+AddType image/svg+xml .svg
+AddType application/wasm .wasm
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript application/json image/svg+xml application/wasm
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+
+  # Pagine (app, demo, privacy): si ricontrollano a ogni apertura, così un aggiornamento arriva subito.
+  # L'app controlla gli aggiornamenti scaricando la pagina con ?v= e senza cache.
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  # Lettore RAW e altri script senza versione nel nome: si ricontrollano (risposta 304 se non sono cambiati).
+  <FilesMatch "\.js$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+
+  # Configurazioni del sito (chiavi pubbliche di Web3Forms e Google, elenco dei furti): sempre fresche.
+  <FilesMatch "^(modulo|drive|furti)\.json$">
+    Header set Cache-Control "no-store"
+  </FilesMatch>
+
+  # Immagini del sito (copertina, anteprime): una settimana.
+  <FilesMatch "\.(png|jpe?g|webp|gif|svg|ico)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+
+  # CORS (2.55.3). Le copie di KYL aperte dal computer (file://, origine «null») leggono dal sito solo queste risorse pubbliche:
+  # la pagina dell'app per il controllo degli aggiornamenti («/» e /index.html), il lettore RAW e le tre configurazioni pubbliche.
+  # Niente credenziali (nessun cookie, nessun Allow-Credentials) e nessun'altra risorsa: privacy, demo, immagini e community/ restano
+  # leggibili solo dal sito stesso. Richieste GET semplici: nessuna preflight da autorizzare.
+  <If "%{REQUEST_URI} =~ m#^/(index\.html|lettore-raw\.js|modulo\.json|drive\.json|furti\.json)?$#">
+    Header set Access-Control-Allow-Origin "*"
+  </If>
+
+  # Archivio Community pubblicato: i dati si ricontrollano dopo 5 minuti; foto e foto delle chart hanno nomi
+  # con l'impronta del contenuto, quindi non cambiano mai: cache lunga.
+  <If "%{REQUEST_URI} =~ m#^/community/.*\.json$#">
+    Header set Cache-Control "public, max-age=300"
+  </If>
+  <If "%{REQUEST_URI} =~ m#^/community/(foto|chart)/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+</IfModule>

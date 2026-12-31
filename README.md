@@ -1,8 +1,8 @@
-<p align="center"><a href="https://jacopotofani.github.io/lens-lab/"><img src="immagini/copertina.png" alt="Lens Lab: organise, compare and rate your lenses like a pro" width="100%"></a></p>
+<p align="center"><a href="https://knowyourlens.com/"><img src="immagini/copertina.png" alt="KYL: organise, compare and rate your lenses like a pro" width="100%"></a></p>
 
-<p align="center"><b><a href="https://jacopotofani.github.io/lens-lab/">Open Lens Lab</a></b> &nbsp;|&nbsp; <b><a href="https://jacopotofani.github.io/lens-lab/demo.html">See the demo</a></b> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a></p>
+<p align="center"><b><a href="https://knowyourlens.com/">Open KYL</a></b> &nbsp;|&nbsp; <b><a href="https://knowyourlens.com/demo.html">See the demo</a></b> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a></p>
 
-Print a chart, photograph it at every aperture and see how your lens really behaves. All you need is your camera and a copy shop. Lens Lab runs in your browser, in English, Italian and, in part, seven more languages, with nothing to install and no account.
+Print a chart, photograph it at every aperture and see how your lens really behaves. All you need is your camera and a copy shop. KYL runs in your browser, in English, Italian and, in part, seven more languages, with nothing to install and no account.
 
 ## Your bag
 All your lenses in one place: photo, serial number, tags, mount, condition and score.
@@ -42,18 +42,18 @@ Repair guides, spare parts, adapters and example videos for each lens, plus your
 Three checks on your camera sensor. Two photos of the sky reveal dust, two photos in the dark reveal dead pixels. From an original photo you can read the shutter count, with many Sony, Nikon and Fujifilm cameras and a few Canon ones.
 
 ## Crop and anamorphics
-Pick a lens and a camera: Lens Lab draws the area the lens covers and the sensor, and tells you the crop. Anamorphic lenses get widened charts from 1.33× to 2×.
+Pick a lens and a camera: KYL draws the area the lens covers and the sensor, and tells you the crop. Anamorphic lenses get widened charts from 1.33× to 2×.
 
 ## Your archive in a link
-Choose the lenses and what to include: Lens Lab puts a copy on your Google Drive and gives you a link. Whoever opens it sees everything, read-only, on a phone too.
+Choose the lenses and what to include: KYL puts a copy on your Google Drive and gives you a link. Whoever opens it sees everything, read-only, on a phone too.
 
 ## Shared results
 If you want, send a lens report to the team, with your consent. After a check it joins the archive, and anyone who adds the same lens sees the average of everyone’s scores, without the tests that are too far off.
 
 ## Getting started
-1. Print a chart from the [`carte`](carte) folder: A4, A3 or 50×70 cm, black and white (`bianco-nero`) or colour (`colori`). From the app you can add your business logo. A monitor works too.
+1. Download a KYL K1 chart from the app (Charts to print): A4, A3, 50×70 or 70×100 cm, black and white or colour, with your logo or text if you like. Every download is a new print with its own identifier. A monitor works too.
 2. Photograph it at every aperture, keeping the same framing.
-3. Open [Lens Lab](https://jacopotofani.github.io/lens-lab/) and load the photos.
+3. Open [KYL](https://knowyourlens.com/) and load the photos.
 
 ![The printable charts](immagini/carte.png)
 
