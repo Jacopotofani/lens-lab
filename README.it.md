@@ -1,6 +1,6 @@
-<p align="center"><a href="https://knowyourlens.com/"><img src="immagini/copertina.png" alt="KYL: organizza, confronta e valuta le tue lenti come un pro" width="100%"></a></p>
+<p align="center"><a href="https://www.knowyourlens.com/"><img src="immagini/copertina.png" alt="KYL: organizza, confronta e valuta le tue lenti come un pro" width="100%"></a></p>
 
-<p align="center"><b><a href="https://knowyourlens.com/">Apri KYL</a></b> &nbsp;|&nbsp; <b><a href="https://knowyourlens.com/demo.html">Guarda la demo</a></b> &nbsp;|&nbsp; <a href="README.md">English</a></p>
+<p align="center"><b><a href="https://www.knowyourlens.com/">Apri KYL</a></b> &nbsp;|&nbsp; <b><a href="https://www.knowyourlens.com/demo.html">Guarda la demo</a></b> &nbsp;|&nbsp; <a href="README.md">English</a></p>
 
 Stampi una carta, la fotografi a ogni diaframma e scopri come si comporta davvero la tua ottica. Bastano la tua macchina e una copisteria. KYL funziona nel browser, senza installare niente e senza account.
 
@@ -55,7 +55,7 @@ Se vuoi, mandi il report di un’ottica al team, con il tuo consenso. Dopo un co
 ## Come si comincia
 1. Scarica una chart KYL K1 dall'app (Carte da stampare): A4, A3, 50×70 o 70×100, in bianco e nero o a colori, con il tuo logo o un tuo testo se vuoi. Ogni download è una stampa nuova con il suo identificativo. Va bene anche un monitor.
 2. Fotografala a ogni diaframma, con lo stesso inquadramento.
-3. Apri [KYL](https://knowyourlens.com/) e carica le foto.
+3. Apri [KYL](https://www.knowyourlens.com/) e carica le foto.
 
 ![Le carte da stampare](immagini/carte.png)
 

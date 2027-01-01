@@ -1,6 +1,6 @@
-<p align="center"><a href="https://knowyourlens.com/"><img src="immagini/copertina.png" alt="KYL: organise, compare and rate your lenses like a pro" width="100%"></a></p>
+<p align="center"><a href="https://www.knowyourlens.com/"><img src="immagini/copertina.png" alt="KYL: organise, compare and rate your lenses like a pro" width="100%"></a></p>
 
-<p align="center"><b><a href="https://knowyourlens.com/">Open KYL</a></b> &nbsp;|&nbsp; <b><a href="https://knowyourlens.com/demo.html">See the demo</a></b> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a></p>
+<p align="center"><b><a href="https://www.knowyourlens.com/">Open KYL</a></b> &nbsp;|&nbsp; <b><a href="https://www.knowyourlens.com/demo.html">See the demo</a></b> &nbsp;|&nbsp; <a href="README.it.md">Italiano</a></p>
 
 Print a chart, photograph it at every aperture and see how your lens really behaves. All you need is your camera and a copy shop. KYL runs in your browser, in English, Italian and, in part, seven more languages, with nothing to install and no account.
 
@@ -53,7 +53,7 @@ If you want, send a lens report to the team, with your consent. After a check it
 ## Getting started
 1. Download a KYL K1 chart from the app (Charts to print): A4, A3, 50×70 or 70×100 cm, black and white or colour, with your logo or text if you like. Every download is a new print with its own identifier. A monitor works too.
 2. Photograph it at every aperture, keeping the same framing.
-3. Open [KYL](https://knowyourlens.com/) and load the photos.
+3. Open [KYL](https://www.knowyourlens.com/) and load the photos.
 
 ![The printable charts](immagini/carte.png)
 
